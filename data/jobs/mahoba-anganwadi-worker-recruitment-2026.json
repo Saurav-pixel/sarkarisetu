@@ -1,0 +1,84 @@
+{
+  "slug": "mahoba-anganwadi-worker-recruitment-2026",
+  "org": "District Programme Officer, Mahoba (ICDS, Uttar Pradesh)",
+  "orgShort": "DPO Mahoba",
+  "title": {
+    "en": "Mahoba Anganwadi Worker Recruitment 2026 – 150 Posts (Women, 12th Pass)",
+    "hi": "महोबा आंगनबाड़ी कार्यकर्ता भर्ती 2026 – 150 पद (महिला, 12वीं पास)"
+  },
+  "postName": "Anganwadi Worker (honorarium-based)",
+  "advtNo": "C-1903/2026-27",
+  "state": "uttar-pradesh",
+  "govt": "state",
+  "jobType": "contract",
+  "qualifications": [
+    "12th"
+  ],
+  "branches": [
+    "any"
+  ],
+  "startDate": "2026-12-06",
+  "lastDate": "2026-12-27",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-12-06"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-27",
+      "time": "12:00 midnight"
+    }
+  ],
+  "vacancies": {
+    "total": 150,
+    "byPost": [
+      {
+        "post": "Anganwadi Worker – Kabrai, Jaitpur, Panwari & Charkhari projects",
+        "count": 150
+      }
+    ]
+  },
+  "age": {
+    "min": 18,
+    "max": 35,
+    "asOn": "2026-07-01",
+    "relaxation": []
+  },
+  "fee": [
+    {
+      "cat": "all",
+      "amount": "Nil"
+    }
+  ],
+  "eligibility": {
+    "en": [
+      "Women only.",
+      "Intermediate (12th) pass or equivalent.",
+      "Usually must be a resident of the village / ward concerned (check notice)."
+    ],
+    "hi": [
+      "केवल महिलाएं।",
+      "इंटरमीडिएट (12वीं) पास या समकक्ष।",
+      "आमतौर पर संबंधित गांव / वार्ड की निवासी होना आवश्यक (सूचना देखें)।"
+    ]
+  },
+  "ad": {
+    "en": "The District Programme Officer, Mahoba has invited online applications from women for 150 Anganwadi Worker posts in Kabrai, Jaitpur, Panwari and Charkhari projects. 12th-pass women aged 18–35 can apply on upanganwadibharti.in till 27 December 2026. No fee.",
+    "hi": "जिला कार्यक्रम अधिकारी, महोबा ने कबरई, जैतपुर, पनवाड़ी और चरखारी परियोजनाओं में आंगनबाड़ी कार्यकर्ता के 150 पदों के लिए महिलाओं से ऑनलाइन आवेदन आमंत्रित किए हैं। 18–35 वर्ष की 12वीं पास महिलाएं 27 दिसंबर 2026 तक upanganwadibharti.in पर आवेदन कर सकती हैं। कोई शुल्क नहीं।"
+  },
+  "links": {
+    "official": "https://upanganwadibharti.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://upanganwadibharti.in"
+  },
+  "verifyNote": {
+    "en": "Anganwadi posts are honorarium-based, not regular government posts. Honorarium amount is in the official notice.",
+    "hi": "आंगनबाड़ी पद मानदेय आधारित हैं, नियमित सरकारी पद नहीं। मानदेय राशि आधिकारिक सूचना में।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10"
+}

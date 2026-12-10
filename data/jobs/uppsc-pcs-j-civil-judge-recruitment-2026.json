@@ -1,0 +1,90 @@
+{
+  "slug": "uppsc-pcs-j-civil-judge-recruitment-2026",
+  "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+  "orgShort": "UPPSC",
+  "title": {
+    "en": "UPPSC PCS-J Civil Judge (Junior Division) Recruitment 2026 – 365 Posts",
+    "hi": "UPPSC PCS-J सिविल जज (जूनियर डिवीजन) भर्ती 2026 – 365 पद"
+  },
+  "postName": "Civil Judge (Junior Division)",
+  "state": "uttar-pradesh",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "law"
+  ],
+  "branches": [
+    "arts"
+  ],
+  "lastDate": "2026-12-21",
+  "dates": [
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-21"
+    },
+    {
+      "en": "Correction & fee reconciliation",
+      "hi": "सुधार एवं शुल्क मिलान",
+      "date": "2026-12-28"
+    }
+  ],
+  "vacancies": {
+    "total": 365,
+    "byPost": [
+      {
+        "post": "Civil Judge (Junior Division)",
+        "count": 365
+      }
+    ]
+  },
+  "age": {
+    "min": 22,
+    "max": 35,
+    "asOn": "2027-07-01",
+    "relaxation": [],
+    "note": {
+      "en": "Category-wise relaxation as per UP Government rules.",
+      "hi": "वर्गवार आयु छूट उत्तर प्रदेश सरकार के नियमानुसार।"
+    }
+  },
+  "feeNote": {
+    "en": "Fee differs by category; see notification. Pay online or by SBI e-Challan.",
+    "hi": "शुल्क वर्ग के अनुसार; अधिसूचना देखें। ऑनलाइन या SBI ई-चालान से भुगतान।"
+  },
+  "eligibility": {
+    "en": [
+      "Bachelor's degree in Law (LLB) from a recognised university. Fresh graduates can apply; no practice required.",
+      "Knowledge of Hindi in Devanagari script."
+    ],
+    "hi": [
+      "मान्यता प्राप्त विश्वविद्यालय से विधि स्नातक (LLB)। नए स्नातक भी आवेदन कर सकते हैं; वकालत का अनुभव आवश्यक नहीं।",
+      "देवनागरी लिपि में हिंदी का ज्ञान।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Preliminary exam",
+      "Mains (written)",
+      "Interview"
+    ],
+    "hi": [
+      "प्रारंभिक परीक्षा",
+      "मुख्य (लिखित) परीक्षा",
+      "साक्षात्कार"
+    ]
+  },
+  "ad": {
+    "en": "UPPSC has notified 365 posts of Civil Judge (Junior Division) under PCS-J 2026. LLB graduates aged 22–35 (as on 1 July 2027) can apply on uppsc.up.nic.in till 21 December 2026.",
+    "hi": "UPPSC ने PCS-J 2026 के तहत सिविल जज (जूनियर डिवीजन) के 365 पदों की अधिसूचना जारी की है। 22–35 वर्ष (1 जुलाई 2027 को) के LLB स्नातक 21 दिसंबर 2026 तक uppsc.up.nic.in पर आवेदन कर सकते हैं।"
+  },
+  "links": {
+    "official": "https://uppsc.up.nic.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://uppsc.up.nic.in"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "jkssb-junior-engineer-civil-recruitment-2026",
+  "org": "J&K Services Selection Board (JKSSB)",
+  "orgShort": "JKSSB",
+  "title": {
+    "en": "JKSSB Junior Engineer (Civil) Recruitment 2026 – 458 Posts (Advt. 11 of 2026)",
+    "hi": "JKSSB जूनियर इंजीनियर (सिविल) भर्ती 2026 – 458 पद (विज्ञापन 11/2026)"
+  },
+  "postName": "Junior Engineer (Civil) – Jal Shakti & PW (R&B) Departments",
+  "advtNo": "11 of 2026",
+  "state": "jammu-kashmir",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "diploma",
+    "btech"
+  ],
+  "branches": [
+    "civil"
+  ],
+  "startDate": "2026-11-30",
+  "lastDate": "2026-12-29",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-30"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-29"
+    }
+  ],
+  "vacancies": {
+    "total": 458,
+    "byPost": [
+      {
+        "post": "Jal Shakti Department",
+        "count": 282
+      },
+      {
+        "post": "Public Works (R&B) Department",
+        "count": 176
+      }
+    ]
+  },
+  "age": {
+    "max": 40,
+    "asOn": "2026-01-01",
+    "relaxation": [],
+    "note": {
+      "en": "Category-wise relaxation as per J&K rules.",
+      "hi": "वर्गवार आयु छूट J&K नियमानुसार।"
+    }
+  },
+  "feeNote": {
+    "en": "See official notification for the fee.",
+    "hi": "शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+  },
+  "salary": [
+    "Pay Level-6 (₹35,400 – ₹1,12,400)"
+  ],
+  "eligibility": {
+    "en": [
+      "Diploma or Degree in Civil Engineering."
+    ],
+    "hi": [
+      "सिविल इंजीनियरिंग में डिप्लोमा या डिग्री।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Written (OMR) examination – merit"
+    ],
+    "hi": [
+      "लिखित (OMR) परीक्षा – मेरिट"
+    ]
+  },
+  "ad": {
+    "en": "JKSSB has advertised 458 Junior Engineer (Civil) posts – 282 in Jal Shakti and 176 in PW (R&B). Civil diploma or degree holders up to 40 years can apply on jkssb.nic.in till 29 December 2026.",
+    "hi": "JKSSB ने जूनियर इंजीनियर (सिविल) के 458 पद विज्ञापित किए हैं – जल शक्ति में 282 और PW (R&B) में 176। 40 वर्ष तक के सिविल डिप्लोमा/डिग्री धारक 29 दिसंबर 2026 तक jkssb.nic.in पर आवेदन कर सकते हैं।",
+    "regional": {
+      "lang": "ur",
+      "text": "جموں و کشمیر سروسز سلیکشن بورڈ (JKSSB) نے جونیئر انجینئر (سول) کی 458 اسامیوں کے لیے آن لائن درخواستیں طلب کی ہیں۔ سول انجینئرنگ میں ڈپلومہ یا ڈگری رکھنے والے امیدوار 29 دسمبر 2026 تک jkssb.nic.in پر درخواست دے سکتے ہیں۔ درخواست دینے سے پہلے سرکاری اشتہار ضرور پڑھیں۔"
+    }
+  },
+  "links": {
+    "official": "https://jkssb.nic.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://jkssb.nic.in"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10"
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "nhm-cooch-behar-contractual-recruitment-2026",
+  "org": "District Health & Family Welfare Samiti, Cooch Behar (NHM)",
+  "orgShort": "NHM Cooch Behar",
+  "title": {
+    "en": "NHM Cooch Behar Recruitment 2026 – 63 Contractual Staff Nurse, CHA, MO (AYUSH) & Other Posts",
+    "hi": "NHM कूचबिहार भर्ती 2026 – 63 संविदा स्टाफ नर्स, CHA, MO (आयुष) एवं अन्य पद"
+  },
+  "postName": "Staff Nurse, Community Health Assistant, Medical Officer (AYUSH) and 7 other posts",
+  "state": "west-bengal",
+  "govt": "state",
+  "jobType": "contract",
+  "qualifications": [
+    "medical",
+    "diploma",
+    "graduate"
+  ],
+  "branches": [
+    "science"
+  ],
+  "lastDate": "2026-12-14",
+  "dates": [
+    {
+      "en": "Notification",
+      "hi": "अधिसूचना",
+      "date": "2026-11-26"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-14",
+      "time": "5:00 PM"
+    }
+  ],
+  "vacancies": {
+    "total": 63,
+    "byPost": [
+      {
+        "post": "10 posts (post-wise table in notification)",
+        "count": 63
+      }
+    ]
+  },
+  "age": {
+    "relaxation": [],
+    "note": {
+      "en": "Age limit differs by post (reported 21–40 years). Check the notification.",
+      "hi": "पद अनुसार आयु सीमा अलग (बताई गई 21–40 वर्ष)। अधिसूचना देखें।"
+    }
+  },
+  "fee": [
+    {
+      "cat": "all",
+      "amount": "Nil"
+    }
+  ],
+  "eligibility": {
+    "en": [
+      "Post-wise: GNM/ANM, B.Sc Nursing, BAMS/BHMS/BUMS, DMLT/BMLT, MSW, MBA etc.",
+      "Permanent residents of West Bengal; some posts need local-language knowledge."
+    ],
+    "hi": [
+      "पदवार: GNM/ANM, B.Sc नर्सिंग, BAMS/BHMS/BUMS, DMLT/BMLT, MSW, MBA आदि।",
+      "पश्चिम बंगाल के स्थायी निवासी; कुछ पदों के लिए स्थानीय भाषा का ज्ञान।"
+    ]
+  },
+  "ad": {
+    "en": "The District Health & Family Welfare Samiti, Cooch Behar has invited online applications for 63 contractual posts under the National Health Mission, including Staff Nurse, Community Health Assistant and Medical Officer (AYUSH). Apply on wbhealth.gov.in by 14 December 2026, 5 PM. No fee.",
+    "hi": "जिला स्वास्थ्य एवं परिवार कल्याण समिति, कूचबिहार ने राष्ट्रीय स्वास्थ्य मिशन के तहत स्टाफ नर्स, सामुदायिक स्वास्थ्य सहायक और चिकित्सा अधिकारी (आयुष) सहित 63 संविदा पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। 14 दिसंबर 2026 शाम 5 बजे तक wbhealth.gov.in पर आवेदन करें। कोई शुल्क नहीं।",
+    "regional": {
+      "lang": "bn",
+      "text": "কোচবিহার জেলা স্বাস্থ্য ও পরিবার কল্যাণ সমিতি জাতীয় স্বাস্থ্য মিশনের অধীনে স্টাফ নার্স, কমিউনিটি হেলথ অ্যাসিস্ট্যান্ট, মেডিক্যাল অফিসার (আয়ুষ) সহ ৬৩টি চুক্তিভিত্তিক পদে অনলাইন আবেদন আহ্বান করেছে। পশ্চিমবঙ্গের স্থায়ী বাসিন্দারা ১৪ ডিসেম্বর ২০২৬ বিকেল ৫টা পর্যন্ত wbhealth.gov.in-এ আবেদন করতে পারবেন। কোনো আবেদন ফি নেই।"
+    }
+  },
+  "links": {
+    "official": "https://coochbehar.gov.in",
+    "apply": "https://wbhealth.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Contract posts: pay and tenure differ by post. Salary was not confirmed.",
+    "hi": "संविदा पद: वेतन व अवधि पद अनुसार। वेतन की पुष्टि नहीं हुई।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

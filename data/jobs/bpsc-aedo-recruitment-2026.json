@@ -1,0 +1,84 @@
+{
+  "slug": "bpsc-aedo-recruitment-2026",
+  "org": "Bihar Public Service Commission (BPSC)",
+  "orgShort": "BPSC",
+  "title": {
+    "en": "BPSC AEDO Recruitment 2026 – 935 Assistant Education Development Officer Posts (Advt. 16/2026)",
+    "hi": "BPSC AEDO भर्ती 2026 – 935 सहायक शिक्षा विकास पदाधिकारी पद (विज्ञापन 16/2026)"
+  },
+  "postName": "Assistant Education Development Officer (Education Department, Bihar)",
+  "advtNo": "16/2026",
+  "state": "bihar",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "graduate"
+  ],
+  "branches": [
+    "any"
+  ],
+  "lastDate": "2026-12-31",
+  "dates": [
+    {
+      "en": "Notification",
+      "hi": "अधिसूचना",
+      "date": "2026-11-26"
+    },
+    {
+      "en": "Last date for fee payment",
+      "hi": "शुल्क भुगतान की अंतिम तिथि",
+      "date": "2026-12-30"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-31"
+    }
+  ],
+  "vacancies": {
+    "total": 935,
+    "byPost": [
+      {
+        "post": "AEDO – total (includes 319 for women, 37 PwBD, 19 freedom-fighter descendants under horizontal reservation)",
+        "count": 935
+      }
+    ]
+  },
+  "age": {
+    "min": 21,
+    "max": 37,
+    "relaxation": [],
+    "note": {
+      "en": "Age limit reported by aggregator sites; category-wise relaxation as per Bihar Govt rules. Confirm in the notification.",
+      "hi": "आयु सीमा समाचार स्रोतों के अनुसार; वर्गवार छूट बिहार सरकार के नियमानुसार। अधिसूचना में पुष्टि करें।"
+    }
+  },
+  "feeNote": {
+    "en": "See official notification for the fee amount.",
+    "hi": "शुल्क राशि आधिकारिक अधिसूचना में देखें।"
+  },
+  "eligibility": {
+    "en": [
+      "Bachelor's degree from a recognised university."
+    ],
+    "hi": [
+      "मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री।"
+    ]
+  },
+  "ad": {
+    "en": "Bihar Public Service Commission has issued Advt. 16/2026 for 935 Assistant Education Development Officer posts in the Education Department. Graduates can apply online on bpsc.bihar.gov.in till 31 December 2026. This replaces the earlier Advt. 87/2025.",
+    "hi": "बिहार लोक सेवा आयोग ने शिक्षा विभाग में सहायक शिक्षा विकास पदाधिकारी के 935 पदों के लिए विज्ञापन 16/2026 जारी किया है। स्नातक उम्मीदवार 31 दिसंबर 2026 तक bpsc.bihar.gov.in पर ऑनलाइन आवेदन कर सकते हैं। यह पहले के विज्ञापन 87/2025 का स्थान लेता है।"
+  },
+  "links": {
+    "official": "https://bpsc.bihar.gov.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://bpsc.bihar.gov.in"
+  },
+  "verifyNote": {
+    "en": "Some sources give 30 December as the last date. Fee and age are not yet confirmed from the official PDF.",
+    "hi": "कुछ स्रोत अंतिम तिथि 30 दिसंबर बताते हैं। शुल्क व आयु आधिकारिक PDF से पुष्टि नहीं हुई है।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10"
+}

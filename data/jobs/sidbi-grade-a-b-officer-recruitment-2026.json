@@ -1,0 +1,67 @@
+{
+  "slug": "sidbi-grade-a-b-officer-recruitment-2026",
+  "org": "Small Industries Development Bank of India (SIDBI)",
+  "orgShort": "SIDBI",
+  "title": {
+    "en": "SIDBI Grade A & B Officer Recruitment 2026 – 68 Posts",
+    "hi": "SIDBI ग्रेड A एवं B अधिकारी भर्ती 2026 – 68 पद"
+  },
+  "postName": "Assistant Manager (Grade A) & Manager (Grade B)",
+  "state": "all-india",
+  "govt": "bank",
+  "jobType": "permanent",
+  "qualifications": [
+    "graduate",
+    "postgraduate"
+  ],
+  "branches": [
+    "any"
+  ],
+  "lastDate": "2026-12-11",
+  "dates": [
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-11"
+    },
+    {
+      "en": "Online exam",
+      "hi": "ऑनलाइन परीक्षा",
+      "text": "27 December 2026 (tentative)"
+    }
+  ],
+  "vacancies": {
+    "total": 68,
+    "byPost": [
+      {
+        "post": "Assistant Manager (Grade A)",
+        "count": 63
+      },
+      {
+        "post": "Manager (Grade B)",
+        "count": 5
+      }
+    ]
+  },
+  "feeNote": {
+    "en": "See official notification for fee and stream-wise eligibility.",
+    "hi": "शुल्क व स्ट्रीम-वार पात्रता के लिए आधिकारिक अधिसूचना देखें।"
+  },
+  "ad": {
+    "en": "Small Industries Development Bank of India (SIDBI) is recruiting 63 Assistant Managers (Grade A) and 5 Managers (Grade B). Online applications and fee payment close on 11 December 2026 on sidbi.in.",
+    "hi": "भारतीय लघु उद्योग विकास बैंक (SIDBI) 63 सहायक प्रबंधक (ग्रेड A) और 5 प्रबंधक (ग्रेड B) की भर्ती कर रहा है। ऑनलाइन आवेदन और शुल्क भुगतान 11 दिसंबर 2026 को sidbi.in पर बंद होंगे।"
+  },
+  "links": {
+    "official": "https://www.sidbi.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://www.sidbi.in"
+  },
+  "verifyNote": {
+    "en": "Eligibility differs by stream (General, Legal, IT etc.). Read the notification.",
+    "hi": "पात्रता स्ट्रीम (सामान्य, विधि, आईटी आदि) के अनुसार अलग है। अधिसूचना पढ़ें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

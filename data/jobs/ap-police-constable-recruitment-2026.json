@@ -1,0 +1,132 @@
+{
+  "slug": "ap-police-constable-recruitment-2026",
+  "org": "AP State Level Police Recruitment Board (SLPRB)",
+  "orgShort": "AP SLPRB",
+  "title": {
+    "en": "AP Police Constable Recruitment 2026 – 1156 Constable, Fireman & Warder Posts",
+    "hi": "AP पुलिस कांस्टेबल भर्ती 2026 – 1156 कांस्टेबल, फायरमैन एवं वार्डर पद"
+  },
+  "postName": "SCT Police Constable (Civil & AR), Firemen, Jail Warders",
+  "advtNo": "Rc.No.91/SLPRB/Rect.2/2026",
+  "state": "andhra-pradesh",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "12th"
+  ],
+  "branches": [
+    "any"
+  ],
+  "lastDate": "2026-12-16",
+  "dates": [
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-16",
+      "time": "5:00 PM"
+    },
+    {
+      "en": "Preliminary written test",
+      "hi": "प्रारंभिक लिखित परीक्षा",
+      "date": "2027-01-31",
+      "text": "10 AM – 1 PM"
+    }
+  ],
+  "vacancies": {
+    "total": 1156,
+    "byPost": [
+      {
+        "post": "SCT PC (Civil)",
+        "count": 542
+      },
+      {
+        "post": "SCT PC (AR)",
+        "count": 285
+      },
+      {
+        "post": "Firemen",
+        "count": 158
+      },
+      {
+        "post": "Jail Warders (Men)",
+        "count": 150
+      },
+      {
+        "post": "Jail Warders (Women)",
+        "count": 21
+      }
+    ]
+  },
+  "age": {
+    "asOn": "2026-07-01",
+    "relaxation": [],
+    "note": {
+      "en": "Age is reckoned as on 1 July 2026; limits are in the official notification.",
+      "hi": "आयु की गणना 1 जुलाई 2026 को; सीमा आधिकारिक अधिसूचना में।"
+    }
+  },
+  "fee": [
+    {
+      "cat": "general",
+      "amount": "₹300 (OC incl. EWS, AP local)"
+    },
+    {
+      "cat": "bc",
+      "amount": "₹300 (AP local)"
+    },
+    {
+      "cat": "sc",
+      "amount": "₹150 (AP local)"
+    },
+    {
+      "cat": "st",
+      "amount": "₹150 (AP local)"
+    }
+  ],
+  "feeNote": {
+    "en": "Fee reported by one source; confirm on slprb.ap.gov.in.",
+    "hi": "शुल्क एक स्रोत के अनुसार; slprb.ap.gov.in पर पुष्टि करें।"
+  },
+  "eligibility": {
+    "en": [
+      "Intermediate (10+2) or equivalent (verify in notification).",
+      "Physical standards as per SLPRB rules."
+    ],
+    "hi": [
+      "इंटरमीडिएट (10+2) या समकक्ष (अधिसूचना में पुष्टि करें)।",
+      "शारीरिक मानक SLPRB नियमानुसार।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Preliminary written test",
+      "Physical Measurement & Efficiency Test",
+      "Final written exam"
+    ],
+    "hi": [
+      "प्रारंभिक लिखित परीक्षा",
+      "शारीरिक माप एवं दक्षता परीक्षा",
+      "अंतिम लिखित परीक्षा"
+    ]
+  },
+  "ad": {
+    "en": "Andhra Pradesh SLPRB has notified 1,156 posts of Police Constable (Civil & AR), Firemen and Jail Warders. Apply on slprb.ap.gov.in by 16 December 2026, 5 PM. The preliminary written test is on 31 January 2027.",
+    "hi": "आंध्र प्रदेश SLPRB ने पुलिस कांस्टेबल (सिविल व AR), फायरमैन और जेल वार्डर के 1,156 पदों की अधिसूचना जारी की है। 16 दिसंबर 2026 शाम 5 बजे तक slprb.ap.gov.in पर आवेदन करें। प्रारंभिक लिखित परीक्षा 31 जनवरी 2027 को होगी।",
+    "regional": {
+      "lang": "te",
+      "text": "ఆంధ్రప్రదేశ్ రాష్ట్ర స్థాయి పోలీస్ నియామక మండలి (SLPRB) 1,156 కానిస్టేబుల్, ఫైర్‌మెన్, జైలు వార్డర్ పోస్టుల భర్తీకి నోటిఫికేషన్ విడుదల చేసింది. అర్హులైన అభ్యర్థులు 16 డిసెంబర్ 2026 సాయంత్రం 5 గంటల లోపు slprb.ap.gov.in లో దరఖాస్తు చేసుకోవాలి. ప్రిలిమినరీ రాత పరీక్ష 31 జనవరి 2027న జరుగుతుంది."
+    }
+  },
+  "links": {
+    "official": "https://slprb.ap.gov.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://slprb.ap.gov.in"
+  },
+  "verifyNote": {
+    "en": "Fee, age limits and qualification were not confirmed from the official PDF.",
+    "hi": "शुल्क, आयु सीमा व योग्यता आधिकारिक PDF से पुष्टि नहीं हुई।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10"
+}

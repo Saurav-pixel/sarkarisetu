@@ -60,6 +60,8 @@ const T = {
     autoNote: 'This list is updated automatically from official websites several times a day. Each link opens the official page.',
     readIn: 'Read in', switchLang: 'हिंदी में पढ़ें', centralJobs: 'Central Government jobs (open to all states)',
     status: 'Status', released: 'Released', expected: 'Expected soon', found: 'Found on',
+    jobType: 'Job type', govt: 'Employer type', byType: 'Jobs by Type', central: 'Central Govt Jobs', stateJobs: 'State Govt Jobs',
+    noStateJobs: (s) => `No ${s} state government job is listed right now. Central government jobs below are open to candidates from every state.`,
     howSteps: ['Read the official notification carefully and check eligibility.', 'Register / log in on the official application portal.', 'Fill in the form, upload photo, signature and documents.', 'Pay the application fee (if applicable).', 'Submit and keep a printout / PDF of the confirmation page.'],
   },
   hi: {
@@ -79,6 +81,8 @@ const T = {
     autoNote: 'यह सूची आधिकारिक वेबसाइटों से दिन में कई बार अपने आप अपडेट होती है। हर लिंक आधिकारिक पेज खोलता है।',
     readIn: 'पढ़ें', switchLang: 'Read in English', centralJobs: 'केंद्र सरकार की नौकरियां (सभी राज्यों के लिए)',
     status: 'स्थिति', released: 'जारी', expected: 'जल्द जारी होगा', found: 'तिथि',
+    jobType: 'नौकरी का प्रकार', govt: 'नियोक्ता', byType: 'प्रकार के अनुसार नौकरियां', central: 'केंद्र सरकार की नौकरियां', stateJobs: 'राज्य सरकार की नौकरियां',
+    noStateJobs: (s) => `अभी ${s} राज्य सरकार की कोई नौकरी सूचीबद्ध नहीं है। नीचे दी गई केंद्र सरकार की नौकरियां सभी राज्यों के उम्मीदवारों के लिए हैं।`,
     howSteps: ['आधिकारिक अधिसूचना ध्यान से पढ़ें और पात्रता जांचें।', 'आधिकारिक आवेदन पोर्टल पर पंजीकरण / लॉगिन करें।', 'फॉर्म भरें, फोटो, हस्ताक्षर और दस्तावेज़ अपलोड करें।', 'आवेदन शुल्क का भुगतान करें (यदि लागू हो)।', 'सबमिट करें और पुष्टि पेज का प्रिंट / PDF रखें।'],
   },
 };
@@ -91,6 +95,9 @@ const jobs = fs.readdirSync(path.join(ROOT, 'data/jobs'))
     const dl = j.lastDate ? daysLeft(j.lastDate) : null;
     const notStarted = j.startDate && daysLeft(j.startDate) > 0;
     j.status = dl !== null && dl < 0 ? 'closed' : notStarted ? 'upcoming' : 'open';
+    j.jobType ||= 'permanent';
+    j.govt ||= j.state === 'all-india' ? 'central' : 'state';
+    j.dates ||= []; j.eligibility ||= { en: [] }; j.selection ||= { en: [] }; j.branches ||= []; j.qualifications ||= [];
     j.daysLeft = dl;
     return j;
   })
@@ -153,6 +160,8 @@ ${jsonld.map((o) => `<script type="application/ld+json">${JSON.stringify(o).repl
     <a class="logo" href="${url(home)}">${esc(cfg.name)}</a>
     <nav>
       <a href="${url(lang === 'hi' ? '/hi/jobs/' : '/jobs/')}">${t.latestJobs}</a>
+      <a href="${url('/central-govt-jobs/')}">${lang === 'hi' ? 'केंद्र' : 'Central'}</a>
+      <a href="${url('/state-govt-jobs/')}">${lang === 'hi' ? 'राज्य' : 'State'}</a>
       <a href="${url('/admit-card/')}">${t.admit}</a>
       <a href="${url('/result/')}">${t.result}</a>
       ${otherLang ? `<a class="lang" href="${url(otherLang)}" hreflang="${lang === 'hi' ? 'en' : 'hi'}">${t.switchLang}</a>` : ''}
@@ -192,7 +201,7 @@ function jobCard(j, lang = 'en') {
   return `<article class="card">
   <h3><a href="${url(jobPath(j, lang))}">${esc(j.title[lang] || j.title.en)}</a></h3>
   <p class="meta">${esc(j.orgShort || j.org)} · ${esc(label('states', j.state, lang))}${j.vacancies?.total ? ` · ${num(j.vacancies.total)} ${t.posts}` : ''}${j.lastDate ? ` · ${t.lastDate}: ${fmtDate(j.lastDate, lang)}` : ''}</p>
-  <p class="tags">${statusBadge(j, lang)} ${j.qualifications.map((q) => `<a class="tag" href="${url(`/qualification/${q}/`)}">${esc(label('qualifications', q, lang))}</a>`).join(' ')}</p>
+  <p class="tags">${statusBadge(j, lang)} <a class="tag type-${j.jobType}" href="${url(`/type/${j.jobType}/`)}">${esc(label('jobTypes', j.jobType, lang))}</a> ${j.qualifications.map((q) => `<a class="tag" href="${url(`/qualification/${q}/`)}">${esc(label('qualifications', q, lang))}</a>`).join(' ')}</p>
 </article>`;
 }
 
@@ -228,6 +237,8 @@ function jobPage(j, lang) {
     j.lastDate ? [t.lastDate, `<strong>${fmtDate(j.lastDate, lang)}</strong>`] : null,
     [t.qual, j.qualifications.map((q) => `<a href="${url(`/qualification/${q}/`)}">${esc(label('qualifications', q, lang))}</a>`).join(', ')],
     [t.state, `<a href="${url(`/state/${j.state}/`)}">${esc(label('states', j.state, lang))}</a>`],
+    [t.jobType, `<a href="${url(`/type/${j.jobType}/`)}">${esc(label('jobTypes', j.jobType, lang))}</a>`],
+    [t.govt, esc(label('govt', j.govt, lang))],
   ].filter(Boolean);
   s.push(`<div class="tbl glance"><table><tbody>${glance.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</tbody></table></div>`);
 
@@ -242,22 +253,22 @@ function jobPage(j, lang) {
   ].filter((b) => b && b.text);
   // show current language first & open
   blocks.sort((a, b) => (a.code === lang ? -1 : b.code === lang ? 1 : 0));
-  s.push(blocks.map((b, i) => `<details class="adv"${i === 0 ? ' open' : ''}><summary>${esc(b.name)}</summary><p lang="${b.code}">${esc(b.text)}</p></details>`).join('\n'));
+  s.push(blocks.map((b, i) => `<details class="adv"${i === 0 ? ' open' : ''}><summary>${esc(b.name)}</summary><p lang="${b.code}"${['ur'].includes(b.code) ? ' dir="rtl"' : ''}>${esc(b.text)}</p></details>`).join('\n'));
 
   s.push(adSlot());
 
   // dates
-  s.push(`<h2>${t.dates}</h2>`);
-  s.push(table(null, j.dates.map((d) => [esc(d[lang] || d.en), d.date ? `${fmtDate(d.date, lang)}${d.time ? ` (${esc(d.time)})` : ''}` : esc(d.text)])));
+  if (j.dates.length) s.push(`<h2>${t.dates}</h2>`);
+  if (j.dates.length) s.push(table(null, j.dates.map((d) => [esc(d[lang] || d.en), d.date ? `${fmtDate(d.date, lang)}${d.time ? ` (${esc(d.time)})` : ''}` : esc(d.text)])));
 
   // fee
-  s.push(`<h2>${t.fee}</h2>`);
+  if (j.fee?.length || j.feeNote) s.push(`<h2>${t.fee}</h2>`);
   if (j.fee?.length) s.push(table([t.category, t.amount], j.fee.map((f) => [esc(f.label ? L(f.label) : label('categories', f.cat, lang)), esc(f.amount)])));
   if (j.feeNote) s.push(`<p>${esc(L(j.feeNote))}</p>`);
 
   // age
-  s.push(`<h2>${t.age}</h2>`);
   const a = j.age || {};
+  if (a.min || a.max || a.note) s.push(`<h2>${t.age}</h2>`);
   if (a.min || a.max) {
     s.push(`<p>${a.min ? `${t.minAge}: <strong>${a.min} ${t.years}</strong>` : ''}${a.min && a.max ? ' · ' : ''}${a.max ? `${t.maxAge}: <strong>${a.max} ${t.years}</strong>` : ''}${a.asOn ? ` · ${t.asOn} ${fmtDate(a.asOn, lang)}` : ''}</p>`);
   }
@@ -270,8 +281,8 @@ function jobPage(j, lang) {
   if (a.note) s.push(`<p class="muted">${esc(L(a.note))}</p>`);
 
   // vacancy
-  s.push(`<h2>${t.vacancy}</h2>`);
   const v = j.vacancies || {};
+  if (v.byPost?.length || v.byCategory) s.push(`<h2>${t.vacancy}</h2>`);
   if (v.byPost?.length) s.push(table([t.post, t.count], [...v.byPost.map((p) => [esc(p.post), num(p.count)]), [`<strong>${t.total}</strong>`, `<strong>${num(v.total)}</strong>`]]));
   if (v.byCategory) s.push(table([t.category, t.count], [...Object.entries(v.byCategory).map(([c, n]) => [esc(label('categories', c, lang)), num(n)]), [`<strong>${t.total}</strong>`, `<strong>${num(v.total)}</strong>`]]));
 
@@ -279,14 +290,16 @@ function jobPage(j, lang) {
   if (j.salary?.length) s.push(`<h2>${t.salary}</h2><ul>${j.salary.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`);
 
   // eligibility
-  s.push(`<h2>${t.eligibility}</h2><ul>${(j.eligibility[lang] || j.eligibility.en).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`);
+  const elig = j.eligibility[lang] || j.eligibility.en;
+  if (elig.length) s.push(`<h2>${t.eligibility}</h2><ul>${elig.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`);
   if (j.branches?.length) s.push(`<p class="tags">${j.branches.map((b) => `<a class="tag" href="${url(`/branch/${b}/`)}">${esc(label('branches', b, lang))}</a>`).join(' ')}</p>`);
 
   s.push(adSlot());
 
   // selection & syllabus
-  s.push(`<h2>${t.selection}</h2><ol>${(j.selection[lang] || j.selection.en).map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`);
-  s.push(`<h2>${t.syllabus}</h2>`);
+  const sel = j.selection[lang] || j.selection.en;
+  if (sel.length) s.push(`<h2>${t.selection}</h2><ol>${sel.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`);
+  if (j.syllabus?.length || j.syllabusNote) s.push(`<h2>${t.syllabus}</h2>`);
   for (const st of j.syllabus || []) s.push(`<h3>${esc(st.stage)}</h3><ul>${st.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`);
   if (j.syllabusNote) s.push(`<p>${esc(L(j.syllabusNote))}</p>`);
 
@@ -316,7 +329,7 @@ function jobPage(j, lang) {
     '@context': 'https://schema.org', '@type': 'JobPosting',
     title: j.postName, description: `<p>${esc(j.ad.en)}</p>`,
     datePosted: j.startDate || j.postedOn, validThrough: j.lastDate ? `${j.lastDate}T23:59:00+05:30` : undefined,
-    employmentType: 'FULL_TIME',
+    employmentType: { permanent: 'FULL_TIME', contract: 'CONTRACTOR', apprentice: 'INTERN' }[j.jobType] || 'FULL_TIME',
     hiringOrganization: { '@type': 'Organization', name: j.org, sameAs: lk.official },
     jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressCountry: 'IN', addressRegion: j.state === 'all-india' ? undefined : label('states', j.state) } },
     totalJobOpenings: j.vacancies?.total, directApply: false,
@@ -374,7 +387,8 @@ const groups = (key) => {
 const byQual = groups('qualifications');
 const byBranch = groups('branches');
 const byState = groups('state');
-const chips = (group, map, base, lang = 'en') => `<p class="chips">${Object.keys(tax[group]).filter((k) => map[k]?.length).map((k) => `<a class="chip" href="${url(`/${base}/${k}/`)}">${esc(label(group, k, lang))} <span>${map[k].filter((j) => j.status !== 'closed').length}</span></a>`).join(' ')}</p>`;
+const byType = groups('jobType');
+const chips = (group, map, base, lang = 'en', all = false) => `<p class="chips">${Object.keys(tax[group]).filter((k) => all || map[k]?.length).map((k) => `<a class="chip" href="${url(`/${base}/${k}/`)}">${esc(label(group, k, lang))} <span>${(map[k] || []).filter((j) => j.status !== 'closed').length}</span></a>`).join(' ')}</p>`;
 
 // home pages
 for (const lang of ['en', 'hi']) {
@@ -398,8 +412,10 @@ ${adSlot()}
 <section><h2>${t.admit}</h2>${linkList([...admitCards].sort(byDateDesc), lang, 8)}<p><a href="${url('/admit-card/')}">${t.viewAll} →</a></p></section>
 <section><h2>${t.result}</h2>${linkList([...results].sort(byDateDesc), lang, 8)}<p><a href="${url('/result/')}">${t.viewAll} →</a></p></section>
 </div>
+<h2>${t.byType}</h2>${chips('jobTypes', byType, 'type', lang)}
+<p><a href="${url('/central-govt-jobs/')}">${t.central} →</a> · <a href="${url('/state-govt-jobs/')}">${t.stateJobs} →</a></p>
 <h2>${t.byQual}</h2>${chips('qualifications', byQual, 'qualification', lang)}
-<h2>${t.byState}</h2>${chips('states', byState, 'state', lang)}
+<h2>${t.byState}</h2>${chips('states', byState, 'state', lang, true)}
 <h2>${t.byBranch}</h2>${chips('branches', byBranch, 'branch', lang)}`;
   const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.name, url: abs('/'), inLanguage: ['en-IN', 'hi-IN'],
     potentialAction: { '@type': 'SearchAction', target: `${abs('/jobs/')}?q={search_term_string}`, 'query-input': 'required name=search_term_string' } };
@@ -436,13 +452,32 @@ for (const [b, list] of Object.entries(byBranch)) {
     h1: `${name} Government Jobs 2026`, intro: `Government vacancies for ${name} candidates, with eligibility, last date and official links.` }));
 }
 const central = jobs.filter((j) => j.state === 'all-india' && j.status !== 'closed');
-for (const [st, list] of Object.entries(byState)) {
+for (const st of Object.keys(tax.states)) {
+  const list = byState[st] || [];
   const name = label('states', st);
+  if (!list.some((j) => j.status !== 'closed') && st !== 'all-india') {
+    write(`state/${st}/index.html`, layout({ title: `${name} Government Jobs 2026`, description: `${name} govt jobs and central government jobs open to candidates from ${name}.`, pathName: `/state/${st}/`, noindex: true,
+      body: `<h1>${esc(name)} Government Jobs 2026</h1><p class="lead">${esc(T.en.noStateJobs(name))}</p>${list.map((j) => jobCard(j)).join('\n')}<h2>${T.en.centralJobs}</h2>${central.map((j) => jobCard(j)).join('\n')}` }));
+    continue;
+  }
   const extra = st !== 'all-india' && central.length ? `<h2>${T.en.centralJobs}</h2>${central.slice(0, 10).map((j) => jobCard(j)).join('\n')}` : '';
   write(`state/${st}/index.html`, listingPage({ pathName: `/state/${st}/`, list, extra,
     h1: st === 'all-india' ? 'Central Government Jobs 2026 (All India)' : `${name} Government Jobs 2026`,
     intro: st === 'all-india' ? 'Central government, railway, PSU and all-India recruitments open to candidates from every state.' : `Latest ${name} govt jobs (${label('states', st, 'hi')} सरकारी नौकरी) with vacancies, age limit, fee and official notification links.` }));
 }
+
+const typeText = {
+  permanent: ['Permanent Government Jobs 2026', 'Regular (permanent) central and state government posts with pay scale, pension benefits and job security.'],
+  contract: ['Contractual Government Jobs 2026', 'Contract-basis and temporary government jobs such as NHM health posts, Anganwadi, project and guest posts, with monthly pay and tenure.'],
+  apprentice: ['Government Apprenticeship 2026', 'Apprentice and training posts in railways, PSUs and state boards for 10th, ITI, diploma and graduate candidates, with monthly stipend.'],
+};
+for (const ty of Object.keys(tax.jobTypes)) {
+  write(`type/${ty}/index.html`, listingPage({ pathName: `/type/${ty}/`, list: byType[ty] || [], h1: typeText[ty][0], intro: typeText[ty][1] }));
+}
+write('central-govt-jobs/index.html', listingPage({ pathName: '/central-govt-jobs/', list: jobs.filter((j) => j.govt !== 'state'),
+  h1: 'Central Government Jobs 2026', intro: 'Jobs in central ministries, UPSC, SSC, railways, defence, central PSUs and banks, open to candidates from all over India.' }));
+write('state-govt-jobs/index.html', listingPage({ pathName: '/state-govt-jobs/', list: jobs.filter((j) => j.govt === 'state'),
+  h1: 'State Government Jobs 2026', intro: 'State PSC, police, SSB, health mission, electricity board and district-level jobs. Choose your state above or browse all.' }).replace('<p class="lead">', `${chips('states', byState, 'state', 'en', true)}<p class="lead">`));
 
 // admit card / result / answer key lists
 const lists = [

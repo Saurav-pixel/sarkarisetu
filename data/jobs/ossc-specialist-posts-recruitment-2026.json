@@ -1,0 +1,108 @@
+{
+  "slug": "ossc-specialist-posts-recruitment-2026",
+  "org": "Odisha Staff Selection Commission (OSSC)",
+  "orgShort": "OSSC",
+  "title": {
+    "en": "OSSC Recruitment 2026 – 132 Technical Assistant, Weaving Supervisor, Tax Collector & Other Posts",
+    "hi": "OSSC भर्ती 2026 – 132 तकनीकी सहायक, बुनाई पर्यवेक्षक, कर संग्राहक एवं अन्य पद"
+  },
+  "postName": "Caretaker, Weaving Supervisor, Primary Investigator, Technical Assistant, Tax & Fees Collector",
+  "state": "odisha",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "10th",
+    "12th",
+    "diploma"
+  ],
+  "branches": [
+    "any"
+  ],
+  "startDate": "2026-11-25",
+  "lastDate": "2026-12-28",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-25"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-28"
+    }
+  ],
+  "vacancies": {
+    "total": 132,
+    "byPost": [
+      {
+        "post": "Tax & Fees Collector (special drive for SC/ST)",
+        "count": 80
+      },
+      {
+        "post": "Technical Assistant",
+        "count": 32
+      },
+      {
+        "post": "Weaving Supervisor",
+        "count": 15
+      },
+      {
+        "post": "Primary Investigator",
+        "count": 3
+      },
+      {
+        "post": "Caretaker",
+        "count": 2
+      }
+    ]
+  },
+  "age": {
+    "max": 42,
+    "relaxation": [],
+    "note": {
+      "en": "Minimum age is 18, 20 or 21 depending on the post; maximum 42. Check post-wise limits in the notification.",
+      "hi": "पद अनुसार न्यूनतम आयु 18, 20 या 21; अधिकतम 42। पदवार सीमा अधिसूचना में देखें।"
+    }
+  },
+  "salary": [
+    "Caretaker & Weaving Supervisor: Level 9",
+    "Primary Investigator: Level 5",
+    "Technical Assistant & Tax and Fees Collector: Level 4 (ORSP 2017)"
+  ],
+  "eligibility": {
+    "en": [
+      "Weaving Supervisor: Diploma in Handloom / Textile Technology.",
+      "Technical Assistant: HSC/Matric + handloom weaving or PMF training from a government body.",
+      "Caretaker: 10+2 + Hospitality / Hotel Management diploma.",
+      "Primary Investigator: +2 with Economics or Statistics."
+    ],
+    "hi": [
+      "बुनाई पर्यवेक्षक: हैंडलूम / टेक्सटाइल टेक्नोलॉजी में डिप्लोमा।",
+      "तकनीकी सहायक: मैट्रिक + सरकारी संस्था से हैंडलूम बुनाई या PMF प्रशिक्षण।",
+      "केयरटेकर: 10+2 + हॉस्पिटैलिटी / होटल मैनेजमेंट डिप्लोमा।",
+      "प्राथमिक अन्वेषक: अर्थशास्त्र या सांख्यिकी के साथ +2।"
+    ]
+  },
+  "ad": {
+    "en": "Odisha Staff Selection Commission has invited online applications for 132 posts including Tax & Fees Collector (80), Technical Assistant (32) and Weaving Supervisor (15). Apply on ossc.gov.in till 28 December 2026.",
+    "hi": "ओडिशा कर्मचारी चयन आयोग ने कर एवं शुल्क संग्राहक (80), तकनीकी सहायक (32) और बुनाई पर्यवेक्षक (15) सहित 132 पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। 28 दिसंबर 2026 तक ossc.gov.in पर आवेदन करें।",
+    "regional": {
+      "lang": "or",
+      "text": "ଓଡ଼ିଶା କର୍ମଚାରୀ ଚୟନ ଆୟୋଗ (OSSC) ଟିକସ ଓ ଶୁଳ୍କ ସଂଗ୍ରାହକ, ବୈଷୟିକ ସହାୟକ ଓ ବୟନ ତତ୍ତ୍ୱାବଧାୟକ ସମେତ 132ଟି ପଦ ପାଇଁ ଅନଲାଇନ ଆବେଦନ ଆହ୍ୱାନ କରିଛି। ଯୋଗ୍ୟ ପ୍ରାର୍ଥୀମାନେ 28 ଡିସେମ୍ବର 2026 ସୁଦ୍ଧା ossc.gov.in ରେ ଆବେଦନ କରିପାରିବେ। ଆବେଦନ ପୂର୍ବରୁ ସରକାରୀ ବିଜ୍ଞପ୍ତି ପଢ଼ନ୍ତୁ।"
+    }
+  },
+  "links": {
+    "official": "https://www.ossc.gov.in",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://www.ossc.gov.in"
+  },
+  "verifyNote": {
+    "en": "Application fee and exact advertisement number were not confirmed. Check the official PDF.",
+    "hi": "आवेदन शुल्क व विज्ञापन संख्या की पुष्टि नहीं हुई। आधिकारिक PDF देखें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

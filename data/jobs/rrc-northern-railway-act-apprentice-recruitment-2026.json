@@ -9,44 +9,135 @@
   "postName": "Act Apprentice (various ITI trades)",
   "advtNo": "",
   "state": "all-india",
-  "qualifications": ["10th", "iti"],
-  "branches": ["iti-trades"],
+  "qualifications": [
+    "10th",
+    "iti"
+  ],
+  "branches": [
+    "iti-trades"
+  ],
   "postedOn": "2026-12-10",
   "updatedOn": "2026-12-10",
   "startDate": "2026-11-11",
   "lastDate": "2026-12-11",
   "dates": [
-    { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू", "date": "2026-11-11" },
-    { "en": "Last date to apply & pay fee", "hi": "आवेदन व शुल्क की अंतिम तिथि", "date": "2026-12-11", "time": "11:59 PM" },
-    { "en": "Merit list", "hi": "मेरिट सूची", "text": "Expected February 2027" }
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-11"
+    },
+    {
+      "en": "Last date to apply & pay fee",
+      "hi": "आवेदन व शुल्क की अंतिम तिथि",
+      "date": "2026-12-11",
+      "time": "11:59 PM"
+    },
+    {
+      "en": "Merit list",
+      "hi": "मेरिट सूची",
+      "text": "Expected February 2027"
+    }
   ],
-  "vacancies": { "total": 4651, "byPost": [ { "post": "Act Apprentice (cluster & trade-wise break-up in notification)", "count": 4651 } ] },
+  "vacancies": {
+    "total": 4651,
+    "byPost": [
+      {
+        "post": "Act Apprentice (cluster & trade-wise break-up in notification)",
+        "count": 4651
+      }
+    ]
+  },
   "age": {
-    "min": 15, "max": 24, "asOn": "2026-12-11",
-    "relaxation": [ { "cat": "obc", "years": 3 }, { "cat": "sc", "years": 5 }, { "cat": "st", "years": 5 }, { "cat": "pwbd", "years": 10 } ],
-    "note": { "en": "Relaxation as per Railway rules.", "hi": "आयु छूट रेलवे नियमों के अनुसार।" }
+    "min": 15,
+    "max": 24,
+    "asOn": "2026-12-11",
+    "relaxation": [
+      {
+        "cat": "obc",
+        "years": 3
+      },
+      {
+        "cat": "sc",
+        "years": 5
+      },
+      {
+        "cat": "st",
+        "years": 5
+      },
+      {
+        "cat": "pwbd",
+        "years": 10
+      }
+    ],
+    "note": {
+      "en": "Relaxation as per Railway rules.",
+      "hi": "आयु छूट रेलवे नियमों के अनुसार।"
+    }
   },
   "fee": [
-    { "cat": "general", "amount": "₹100" },
-    { "cat": "obc", "amount": "₹100" },
-    { "cat": "ews", "amount": "₹100" },
-    { "cat": "sc", "amount": "Nil" },
-    { "cat": "st", "amount": "Nil" },
-    { "cat": "pwbd", "amount": "Nil" },
-    { "cat": "women", "amount": "Nil" }
+    {
+      "cat": "general",
+      "amount": "₹100"
+    },
+    {
+      "cat": "obc",
+      "amount": "₹100"
+    },
+    {
+      "cat": "ews",
+      "amount": "₹100"
+    },
+    {
+      "cat": "sc",
+      "amount": "Nil"
+    },
+    {
+      "cat": "st",
+      "amount": "Nil"
+    },
+    {
+      "cat": "pwbd",
+      "amount": "Nil"
+    },
+    {
+      "cat": "women",
+      "amount": "Nil"
+    }
   ],
-  "feeNote": { "en": "Pay online only. Fee is non-refundable.", "hi": "केवल ऑनलाइन भुगतान। शुल्क वापस नहीं होगा।" },
-  "salary": ["Stipend as per Apprentices Act / Railway Board rules"],
+  "feeNote": {
+    "en": "Pay online only. Fee is non-refundable.",
+    "hi": "केवल ऑनलाइन भुगतान। शुल्क वापस नहीं होगा।"
+  },
+  "salary": [
+    "Stipend as per Apprentices Act / Railway Board rules"
+  ],
   "eligibility": {
-    "en": ["10th (Matriculation) pass with at least 50% marks.", "ITI certificate in the relevant trade (NCVT/SCVT)."],
-    "hi": ["कम से कम 50% अंकों के साथ 10वीं पास।", "संबंधित ट्रेड में आईटीआई प्रमाणपत्र (NCVT/SCVT)।"]
+    "en": [
+      "10th (Matriculation) pass with at least 50% marks.",
+      "ITI certificate in the relevant trade (NCVT/SCVT)."
+    ],
+    "hi": [
+      "कम से कम 50% अंकों के साथ 10वीं पास।",
+      "संबंधित ट्रेड में आईटीआई प्रमाणपत्र (NCVT/SCVT)।"
+    ]
   },
   "selection": {
-    "en": ["Merit list based on marks in 10th and ITI (usual for Act Apprentices)", "Document Verification", "Medical Examination"],
-    "hi": ["10वीं और आईटीआई अंकों के आधार पर मेरिट सूची (अप्रेंटिस में सामान्य प्रक्रिया)", "दस्तावेज़ सत्यापन", "चिकित्सा परीक्षण"]
+    "en": [
+      "Merit list based on marks in 10th and ITI (usual for Act Apprentices)",
+      "Document Verification",
+      "Medical Examination"
+    ],
+    "hi": [
+      "10वीं और आईटीआई अंकों के आधार पर मेरिट सूची (अप्रेंटिस में सामान्य प्रक्रिया)",
+      "दस्तावेज़ सत्यापन",
+      "चिकित्सा परीक्षण"
+    ]
   },
   "syllabus": [],
-  "syllabusNote": { "en": "Usually there is no written exam for Act Apprentice; selection is on merit. Confirm in the notification.", "hi": "आमतौर पर अप्रेंटिस के लिए लिखित परीक्षा नहीं होती; चयन मेरिट पर होता है। अधिसूचना में पुष्टि करें।" },
+  "syllabusNote": {
+    "en": "Usually there is no written exam for Act Apprentice; selection is on merit. Confirm in the notification.",
+    "hi": "आमतौर पर अप्रेंटिस के लिए लिखित परीक्षा नहीं होती; चयन मेरिट पर होता है। अधिसूचना में पुष्टि करें।"
+  },
   "ad": {
     "en": "Railway Recruitment Cell, Northern Railway (New Delhi) is engaging 4,651 Act Apprentices in various trades. Candidates who passed 10th with 50% marks and hold an ITI certificate, aged 15–24 years, can apply online on rrcnr.org until 11 December 2026.",
     "hi": "रेलवे भर्ती प्रकोष्ठ, उत्तर रेलवे (नई दिल्ली) विभिन्न ट्रेडों में 4,651 अप्रेंटिस की भर्ती कर रहा है। 50% अंकों के साथ 10वीं पास और आईटीआई प्रमाणपत्र धारक, 15–24 वर्ष आयु के उम्मीदवार 11 दिसंबर 2026 तक rrcnr.org पर ऑनलाइन आवेदन कर सकते हैं।"
@@ -60,5 +151,7 @@
   "verifyNote": {
     "en": "Some sources mention a CBT while others say selection is merit-based without a written test. Confirm on rrcnr.org.",
     "hi": "कुछ स्रोत CBT बताते हैं, जबकि अन्य बिना लिखित परीक्षा के मेरिट आधारित चयन। rrcnr.org पर पुष्टि करें।"
-  }
+  },
+  "jobType": "apprentice",
+  "govt": "central"
 }

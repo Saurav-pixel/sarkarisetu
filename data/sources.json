@@ -1,28 +1,286 @@
 [
-  { "org": "UPSC", "url": "https://upsc.gov.in/whats-new" },
-  { "org": "SSC", "url": "https://ssc.gov.in" },
-  { "org": "IBPS", "url": "https://www.ibps.in" },
-  { "org": "NTA", "url": "https://nta.ac.in" },
-  { "org": "CBSE CTET", "url": "https://ctet.nic.in" },
-  { "org": "RRB (Chandigarh)", "url": "https://www.rrbcdg.gov.in" },
-  { "org": "RRC Northern Railway", "url": "https://www.rrcnr.org" },
-  { "org": "ASRB ICAR", "url": "https://asrb.gov.in" },
-  { "org": "NIELIT", "url": "https://www.nielit.gov.in" },
-  { "org": "SBI Careers", "url": "https://sbi.co.in/web/careers" },
-  { "org": "APPSC", "url": "https://psc.ap.gov.in" },
-  { "org": "TSPSC / TGPSC", "url": "https://www.tspsc.gov.in" },
-  { "org": "WBPSC", "url": "https://psc.wb.gov.in" },
-  { "org": "RSSB Rajasthan", "url": "https://rssb.rajasthan.gov.in" },
-  { "org": "RPSC Rajasthan", "url": "https://rpsc.rajasthan.gov.in" },
-  { "org": "UPSSSC", "url": "https://upsssc.gov.in" },
-  { "org": "UPPSC", "url": "https://uppsc.up.nic.in" },
-  { "org": "BPSC", "url": "https://bpsc.bihar.gov.in" },
-  { "org": "MPESB", "url": "https://esb.mp.gov.in" },
-  { "org": "HSSC", "url": "https://hssc.gov.in" },
-  { "org": "TNPSC", "url": "https://www.tnpsc.gov.in" },
-  { "org": "KPSC Karnataka", "url": "https://kpsc.kar.nic.in" },
-  { "org": "Kerala PSC", "url": "https://www.keralapsc.gov.in" },
-  { "org": "MPSC", "url": "https://mpsc.gov.in" },
-  { "org": "GPSC", "url": "https://gpsc.gujarat.gov.in" },
-  { "org": "OSSC", "url": "https://www.ossc.gov.in" }
+  {
+    "org": "UPSC",
+    "url": "https://upsc.gov.in/whats-new"
+  },
+  {
+    "org": "SSC",
+    "url": "https://ssc.gov.in"
+  },
+  {
+    "org": "IBPS",
+    "url": "https://www.ibps.in"
+  },
+  {
+    "org": "NTA",
+    "url": "https://nta.ac.in"
+  },
+  {
+    "org": "CBSE CTET",
+    "url": "https://ctet.nic.in"
+  },
+  {
+    "org": "RRB (Chandigarh)",
+    "url": "https://www.rrbcdg.gov.in"
+  },
+  {
+    "org": "RRC Northern Railway",
+    "url": "https://www.rrcnr.org"
+  },
+  {
+    "org": "ASRB ICAR",
+    "url": "https://asrb.gov.in"
+  },
+  {
+    "org": "NIELIT",
+    "url": "https://www.nielit.gov.in"
+  },
+  {
+    "org": "SBI Careers",
+    "url": "https://sbi.co.in/web/careers"
+  },
+  {
+    "org": "APPSC",
+    "url": "https://psc.ap.gov.in"
+  },
+  {
+    "org": "TSPSC / TGPSC",
+    "url": "https://www.tspsc.gov.in"
+  },
+  {
+    "org": "WBPSC",
+    "url": "https://psc.wb.gov.in"
+  },
+  {
+    "org": "RSSB Rajasthan",
+    "url": "https://rssb.rajasthan.gov.in"
+  },
+  {
+    "org": "RPSC Rajasthan",
+    "url": "https://rpsc.rajasthan.gov.in"
+  },
+  {
+    "org": "UPSSSC",
+    "url": "https://upsssc.gov.in"
+  },
+  {
+    "org": "UPPSC",
+    "url": "https://uppsc.up.nic.in"
+  },
+  {
+    "org": "BPSC",
+    "url": "https://bpsc.bihar.gov.in"
+  },
+  {
+    "org": "MPESB",
+    "url": "https://esb.mp.gov.in"
+  },
+  {
+    "org": "HSSC",
+    "url": "https://hssc.gov.in"
+  },
+  {
+    "org": "TNPSC",
+    "url": "https://www.tnpsc.gov.in"
+  },
+  {
+    "org": "KPSC Karnataka",
+    "url": "https://kpsc.kar.nic.in"
+  },
+  {
+    "org": "Kerala PSC",
+    "url": "https://www.keralapsc.gov.in"
+  },
+  {
+    "org": "MPSC",
+    "url": "https://mpsc.gov.in"
+  },
+  {
+    "org": "GPSC",
+    "url": "https://gpsc.gujarat.gov.in"
+  },
+  {
+    "org": "OSSC",
+    "url": "https://www.ossc.gov.in"
+  },
+  {
+    "org": "DSSSB Delhi",
+    "url": "https://dsssb.delhi.gov.in"
+  },
+  {
+    "org": "BSSC Bihar",
+    "url": "https://bssc.bihar.gov.in"
+  },
+  {
+    "org": "JSSC Jharkhand",
+    "url": "https://jssc.jharkhand.gov.in"
+  },
+  {
+    "org": "JPSC Jharkhand",
+    "url": "https://www.jpsc.gov.in"
+  },
+  {
+    "org": "MPPSC",
+    "url": "https://mppsc.mp.gov.in"
+  },
+  {
+    "org": "CG Vyapam",
+    "url": "https://vyapam.cgstate.gov.in"
+  },
+  {
+    "org": "CGPSC",
+    "url": "https://psc.cg.gov.in"
+  },
+  {
+    "org": "HPPSC",
+    "url": "https://www.hppsc.hp.gov.in"
+  },
+  {
+    "org": "HPRCA Himachal",
+    "url": "https://hprca.hp.gov.in"
+  },
+  {
+    "org": "UKSSSC",
+    "url": "https://sssc.uk.gov.in"
+  },
+  {
+    "org": "UKPSC",
+    "url": "https://psc.uk.gov.in"
+  },
+  {
+    "org": "PPSC Punjab",
+    "url": "https://www.ppsc.gov.in"
+  },
+  {
+    "org": "PSSSB Punjab",
+    "url": "https://sssb.punjab.gov.in"
+  },
+  {
+    "org": "HPSC Haryana",
+    "url": "https://hpsc.gov.in"
+  },
+  {
+    "org": "JKSSB",
+    "url": "https://jkssb.nic.in"
+  },
+  {
+    "org": "JKPSC",
+    "url": "https://jkpsc.nic.in"
+  },
+  {
+    "org": "GSSSB Gujarat",
+    "url": "https://gsssb.gujarat.gov.in"
+  },
+  {
+    "org": "OJAS Gujarat",
+    "url": "https://ojas.gujarat.gov.in"
+  },
+  {
+    "org": "OPSC Odisha",
+    "url": "https://www.opsc.gov.in"
+  },
+  {
+    "org": "OSSSC Odisha",
+    "url": "https://www.osssc.gov.in"
+  },
+  {
+    "org": "KEA Karnataka",
+    "url": "https://cetonline.karnataka.gov.in/kea"
+  },
+  {
+    "org": "TNUSRB",
+    "url": "https://www.tnusrb.tn.gov.in"
+  },
+  {
+    "org": "TN MRB",
+    "url": "https://www.mrb.tn.gov.in"
+  },
+  {
+    "org": "APSC Assam",
+    "url": "https://apsc.nic.in"
+  },
+  {
+    "org": "SLPRB AP",
+    "url": "https://slprb.ap.gov.in"
+  },
+  {
+    "org": "TSLPRB Telangana",
+    "url": "https://www.tgprb.in"
+  },
+  {
+    "org": "Goa PSC",
+    "url": "https://gpsc.goa.gov.in"
+  },
+  {
+    "org": "TPSC Tripura",
+    "url": "https://tpsc.tripura.gov.in"
+  },
+  {
+    "org": "WBSSC",
+    "url": "https://www.westbengalssc.com"
+  },
+  {
+    "org": "MPSC Manipur",
+    "url": "https://mpscmanipur.gov.in"
+  },
+  {
+    "org": "RRB Ahmedabad",
+    "url": "https://www.rrbahmedabad.gov.in"
+  },
+  {
+    "org": "RRB Mumbai",
+    "url": "https://www.rrbmumbai.gov.in"
+  },
+  {
+    "org": "Indian Army",
+    "url": "https://joinindianarmy.nic.in"
+  },
+  {
+    "org": "Indian Navy",
+    "url": "https://www.joinindiannavy.gov.in"
+  },
+  {
+    "org": "Indian Air Force",
+    "url": "https://agnipathvayu.cdac.in"
+  },
+  {
+    "org": "CRPF",
+    "url": "https://crpf.gov.in"
+  },
+  {
+    "org": "BSF",
+    "url": "https://rectt.bsf.gov.in"
+  },
+  {
+    "org": "DRDO",
+    "url": "https://www.drdo.gov.in"
+  },
+  {
+    "org": "ISRO",
+    "url": "https://www.isro.gov.in"
+  },
+  {
+    "org": "AIIMS Delhi",
+    "url": "https://www.aiimsexams.ac.in"
+  },
+  {
+    "org": "RBI",
+    "url": "https://opportunities.rbi.org.in"
+  },
+  {
+    "org": "LIC",
+    "url": "https://licindia.in"
+  },
+  {
+    "org": "BEL",
+    "url": "https://bel-india.in"
+  },
+  {
+    "org": "NLC India",
+    "url": "https://www.nlcindia.in"
+  },
+  {
+    "org": "IOCL",
+    "url": "https://iocl.com"
+  }
 ]

@@ -1,65 +1,264 @@
 {
   "qualifications": {
-    "8th": { "en": "8th Pass", "hi": "8वीं पास" },
-    "10th": { "en": "10th Pass", "hi": "10वीं पास" },
-    "12th": { "en": "12th Pass", "hi": "12वीं पास" },
-    "iti": { "en": "ITI", "hi": "आईटीआई" },
-    "diploma": { "en": "Diploma", "hi": "डिप्लोमा" },
-    "graduate": { "en": "Graduate (Any Degree)", "hi": "स्नातक" },
-    "btech": { "en": "B.E. / B.Tech", "hi": "बी.ई. / बी.टेक" },
-    "bvsc": { "en": "B.V.Sc. (Veterinary)", "hi": "बी.वी.एससी. (पशु चिकित्सा)" },
-    "postgraduate": { "en": "Post Graduate", "hi": "स्नातकोत्तर" },
-    "medical": { "en": "MBBS / Nursing / Pharmacy", "hi": "एमबीबीएस / नर्सिंग / फार्मेसी" },
-    "law": { "en": "LLB / Law", "hi": "एलएलबी / विधि" },
-    "teaching": { "en": "B.Ed / D.El.Ed / TET", "hi": "बी.एड / डी.एल.एड / टीईटी" }
+    "8th": {
+      "en": "8th Pass",
+      "hi": "8वीं पास"
+    },
+    "10th": {
+      "en": "10th Pass",
+      "hi": "10वीं पास"
+    },
+    "12th": {
+      "en": "12th Pass",
+      "hi": "12वीं पास"
+    },
+    "iti": {
+      "en": "ITI",
+      "hi": "आईटीआई"
+    },
+    "diploma": {
+      "en": "Diploma",
+      "hi": "डिप्लोमा"
+    },
+    "graduate": {
+      "en": "Graduate (Any Degree)",
+      "hi": "स्नातक"
+    },
+    "btech": {
+      "en": "B.E. / B.Tech",
+      "hi": "बी.ई. / बी.टेक"
+    },
+    "bvsc": {
+      "en": "B.V.Sc. (Veterinary)",
+      "hi": "बी.वी.एससी. (पशु चिकित्सा)"
+    },
+    "postgraduate": {
+      "en": "Post Graduate",
+      "hi": "स्नातकोत्तर"
+    },
+    "medical": {
+      "en": "MBBS / Nursing / Pharmacy",
+      "hi": "एमबीबीएस / नर्सिंग / फार्मेसी"
+    },
+    "law": {
+      "en": "LLB / Law",
+      "hi": "एलएलबी / विधि"
+    },
+    "teaching": {
+      "en": "B.Ed / D.El.Ed / TET",
+      "hi": "बी.एड / डी.एल.एड / टीईटी"
+    }
   },
   "branches": {
-    "civil": { "en": "Civil Engineering", "hi": "सिविल इंजीनियरिंग" },
-    "mechanical": { "en": "Mechanical Engineering", "hi": "मैकेनिकल इंजीनियरिंग" },
-    "electrical": { "en": "Electrical Engineering", "hi": "इलेक्ट्रिकल इंजीनियरिंग" },
-    "electronics": { "en": "Electronics & Communication", "hi": "इलेक्ट्रॉनिक्स एवं संचार" },
-    "computer-science": { "en": "Computer Science / IT", "hi": "कंप्यूटर साइंस / आईटी" },
-    "engineering-any": { "en": "Engineering (Any Branch)", "hi": "इंजीनियरिंग (कोई भी शाखा)" },
-    "agriculture": { "en": "Agriculture", "hi": "कृषि" },
-    "veterinary": { "en": "Veterinary Science", "hi": "पशु चिकित्सा विज्ञान" },
-    "science": { "en": "Science (PCM / PCB)", "hi": "विज्ञान" },
-    "commerce": { "en": "Commerce / Accounts", "hi": "वाणिज्य / लेखा" },
-    "arts": { "en": "Arts / Humanities", "hi": "कला / मानविकी" },
-    "iti-trades": { "en": "ITI Trades (Fitter, Electrician, Welder…)", "hi": "आईटीआई ट्रेड (फिटर, इलेक्ट्रीशियन, वेल्डर…)" },
-    "any": { "en": "Any Stream", "hi": "कोई भी विषय" }
+    "civil": {
+      "en": "Civil Engineering",
+      "hi": "सिविल इंजीनियरिंग"
+    },
+    "mechanical": {
+      "en": "Mechanical Engineering",
+      "hi": "मैकेनिकल इंजीनियरिंग"
+    },
+    "electrical": {
+      "en": "Electrical Engineering",
+      "hi": "इलेक्ट्रिकल इंजीनियरिंग"
+    },
+    "electronics": {
+      "en": "Electronics & Communication",
+      "hi": "इलेक्ट्रॉनिक्स एवं संचार"
+    },
+    "computer-science": {
+      "en": "Computer Science / IT",
+      "hi": "कंप्यूटर साइंस / आईटी"
+    },
+    "engineering-any": {
+      "en": "Engineering (Any Branch)",
+      "hi": "इंजीनियरिंग (कोई भी शाखा)"
+    },
+    "agriculture": {
+      "en": "Agriculture",
+      "hi": "कृषि"
+    },
+    "veterinary": {
+      "en": "Veterinary Science",
+      "hi": "पशु चिकित्सा विज्ञान"
+    },
+    "science": {
+      "en": "Science (PCM / PCB)",
+      "hi": "विज्ञान"
+    },
+    "commerce": {
+      "en": "Commerce / Accounts",
+      "hi": "वाणिज्य / लेखा"
+    },
+    "arts": {
+      "en": "Arts / Humanities",
+      "hi": "कला / मानविकी"
+    },
+    "iti-trades": {
+      "en": "ITI Trades (Fitter, Electrician, Welder…)",
+      "hi": "आईटीआई ट्रेड (फिटर, इलेक्ट्रीशियन, वेल्डर…)"
+    },
+    "any": {
+      "en": "Any Stream",
+      "hi": "कोई भी विषय"
+    }
   },
   "states": {
-    "all-india": { "en": "All India (Central Govt)", "hi": "अखिल भारतीय (केंद्र सरकार)", "lang": null },
-    "andhra-pradesh": { "en": "Andhra Pradesh", "hi": "आंध्र प्रदेश", "lang": "te" },
-    "arunachal-pradesh": { "en": "Arunachal Pradesh", "hi": "अरुणाचल प्रदेश", "lang": null },
-    "assam": { "en": "Assam", "hi": "असम", "lang": "as" },
-    "bihar": { "en": "Bihar", "hi": "बिहार", "lang": "hi" },
-    "chhattisgarh": { "en": "Chhattisgarh", "hi": "छत्तीसगढ़", "lang": "hi" },
-    "delhi": { "en": "Delhi", "hi": "दिल्ली", "lang": "hi" },
-    "goa": { "en": "Goa", "hi": "गोवा", "lang": "kok" },
-    "gujarat": { "en": "Gujarat", "hi": "गुजरात", "lang": "gu" },
-    "haryana": { "en": "Haryana", "hi": "हरियाणा", "lang": "hi" },
-    "himachal-pradesh": { "en": "Himachal Pradesh", "hi": "हिमाचल प्रदेश", "lang": "hi" },
-    "jammu-kashmir": { "en": "Jammu & Kashmir", "hi": "जम्मू और कश्मीर", "lang": "ur" },
-    "jharkhand": { "en": "Jharkhand", "hi": "झारखंड", "lang": "hi" },
-    "karnataka": { "en": "Karnataka", "hi": "कर्नाटक", "lang": "kn" },
-    "kerala": { "en": "Kerala", "hi": "केरल", "lang": "ml" },
-    "madhya-pradesh": { "en": "Madhya Pradesh", "hi": "मध्य प्रदेश", "lang": "hi" },
-    "maharashtra": { "en": "Maharashtra", "hi": "महाराष्ट्र", "lang": "mr" },
-    "manipur": { "en": "Manipur", "hi": "मणिपुर", "lang": "mni" },
-    "meghalaya": { "en": "Meghalaya", "hi": "मेघालय", "lang": null },
-    "mizoram": { "en": "Mizoram", "hi": "मिज़ोरम", "lang": null },
-    "nagaland": { "en": "Nagaland", "hi": "नागालैंड", "lang": null },
-    "odisha": { "en": "Odisha", "hi": "ओडिशा", "lang": "or" },
-    "punjab": { "en": "Punjab", "hi": "पंजाब", "lang": "pa" },
-    "rajasthan": { "en": "Rajasthan", "hi": "राजस्थान", "lang": "hi" },
-    "sikkim": { "en": "Sikkim", "hi": "सिक्किम", "lang": null },
-    "tamil-nadu": { "en": "Tamil Nadu", "hi": "तमिलनाडु", "lang": "ta" },
-    "telangana": { "en": "Telangana", "hi": "तेलंगाना", "lang": "te" },
-    "tripura": { "en": "Tripura", "hi": "त्रिपुरा", "lang": "bn" },
-    "uttar-pradesh": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश", "lang": "hi" },
-    "uttarakhand": { "en": "Uttarakhand", "hi": "उत्तराखंड", "lang": "hi" },
-    "west-bengal": { "en": "West Bengal", "hi": "पश्चिम बंगाल", "lang": "bn" }
+    "all-india": {
+      "en": "All India (Central Govt)",
+      "hi": "अखिल भारतीय (केंद्र सरकार)",
+      "lang": null
+    },
+    "andhra-pradesh": {
+      "en": "Andhra Pradesh",
+      "hi": "आंध्र प्रदेश",
+      "lang": "te"
+    },
+    "arunachal-pradesh": {
+      "en": "Arunachal Pradesh",
+      "hi": "अरुणाचल प्रदेश",
+      "lang": null
+    },
+    "assam": {
+      "en": "Assam",
+      "hi": "असम",
+      "lang": "as"
+    },
+    "bihar": {
+      "en": "Bihar",
+      "hi": "बिहार",
+      "lang": "hi"
+    },
+    "chhattisgarh": {
+      "en": "Chhattisgarh",
+      "hi": "छत्तीसगढ़",
+      "lang": "hi"
+    },
+    "delhi": {
+      "en": "Delhi",
+      "hi": "दिल्ली",
+      "lang": "hi"
+    },
+    "goa": {
+      "en": "Goa",
+      "hi": "गोवा",
+      "lang": "kok"
+    },
+    "gujarat": {
+      "en": "Gujarat",
+      "hi": "गुजरात",
+      "lang": "gu"
+    },
+    "haryana": {
+      "en": "Haryana",
+      "hi": "हरियाणा",
+      "lang": "hi"
+    },
+    "himachal-pradesh": {
+      "en": "Himachal Pradesh",
+      "hi": "हिमाचल प्रदेश",
+      "lang": "hi"
+    },
+    "jammu-kashmir": {
+      "en": "Jammu & Kashmir",
+      "hi": "जम्मू और कश्मीर",
+      "lang": "ur"
+    },
+    "jharkhand": {
+      "en": "Jharkhand",
+      "hi": "झारखंड",
+      "lang": "hi"
+    },
+    "karnataka": {
+      "en": "Karnataka",
+      "hi": "कर्नाटक",
+      "lang": "kn"
+    },
+    "kerala": {
+      "en": "Kerala",
+      "hi": "केरल",
+      "lang": "ml"
+    },
+    "madhya-pradesh": {
+      "en": "Madhya Pradesh",
+      "hi": "मध्य प्रदेश",
+      "lang": "hi"
+    },
+    "maharashtra": {
+      "en": "Maharashtra",
+      "hi": "महाराष्ट्र",
+      "lang": "mr"
+    },
+    "manipur": {
+      "en": "Manipur",
+      "hi": "मणिपुर",
+      "lang": "mni"
+    },
+    "meghalaya": {
+      "en": "Meghalaya",
+      "hi": "मेघालय",
+      "lang": null
+    },
+    "mizoram": {
+      "en": "Mizoram",
+      "hi": "मिज़ोरम",
+      "lang": null
+    },
+    "nagaland": {
+      "en": "Nagaland",
+      "hi": "नागालैंड",
+      "lang": null
+    },
+    "odisha": {
+      "en": "Odisha",
+      "hi": "ओडिशा",
+      "lang": "or"
+    },
+    "punjab": {
+      "en": "Punjab",
+      "hi": "पंजाब",
+      "lang": "pa"
+    },
+    "rajasthan": {
+      "en": "Rajasthan",
+      "hi": "राजस्थान",
+      "lang": "hi"
+    },
+    "sikkim": {
+      "en": "Sikkim",
+      "hi": "सिक्किम",
+      "lang": null
+    },
+    "tamil-nadu": {
+      "en": "Tamil Nadu",
+      "hi": "तमिलनाडु",
+      "lang": "ta"
+    },
+    "telangana": {
+      "en": "Telangana",
+      "hi": "तेलंगाना",
+      "lang": "te"
+    },
+    "tripura": {
+      "en": "Tripura",
+      "hi": "त्रिपुरा",
+      "lang": "bn"
+    },
+    "uttar-pradesh": {
+      "en": "Uttar Pradesh",
+      "hi": "उत्तर प्रदेश",
+      "lang": "hi"
+    },
+    "uttarakhand": {
+      "en": "Uttarakhand",
+      "hi": "उत्तराखंड",
+      "lang": "hi"
+    },
+    "west-bengal": {
+      "en": "West Bengal",
+      "hi": "पश्चिम बंगाल",
+      "lang": "bn"
+    }
   },
   "languages": {
     "te": "తెలుగు (Telugu)",
@@ -77,15 +276,77 @@
     "mni": "মৈতৈলোন্ (Manipuri)"
   },
   "categories": {
-    "general": { "en": "General / UR", "hi": "सामान्य / अनारक्षित" },
-    "obc": { "en": "OBC", "hi": "ओबीसी" },
-    "ews": { "en": "EWS", "hi": "ईडब्ल्यूएस" },
-    "sc": { "en": "SC", "hi": "अनुसूचित जाति" },
-    "st": { "en": "ST", "hi": "अनुसूचित जनजाति" },
-    "pwbd": { "en": "PwBD", "hi": "दिव्यांग" },
-    "women": { "en": "Women", "hi": "महिला" },
-    "exsm": { "en": "Ex-Servicemen", "hi": "पूर्व सैनिक" },
-    "bc": { "en": "BC", "hi": "पिछड़ा वर्ग (BC)" },
-    "all": { "en": "All Categories", "hi": "सभी वर्ग" }
+    "general": {
+      "en": "General / UR",
+      "hi": "सामान्य / अनारक्षित"
+    },
+    "obc": {
+      "en": "OBC",
+      "hi": "ओबीसी"
+    },
+    "ews": {
+      "en": "EWS",
+      "hi": "ईडब्ल्यूएस"
+    },
+    "sc": {
+      "en": "SC",
+      "hi": "अनुसूचित जाति"
+    },
+    "st": {
+      "en": "ST",
+      "hi": "अनुसूचित जनजाति"
+    },
+    "pwbd": {
+      "en": "PwBD",
+      "hi": "दिव्यांग"
+    },
+    "women": {
+      "en": "Women",
+      "hi": "महिला"
+    },
+    "exsm": {
+      "en": "Ex-Servicemen",
+      "hi": "पूर्व सैनिक"
+    },
+    "bc": {
+      "en": "BC",
+      "hi": "पिछड़ा वर्ग (BC)"
+    },
+    "all": {
+      "en": "All Categories",
+      "hi": "सभी वर्ग"
+    }
+  },
+  "jobTypes": {
+    "permanent": {
+      "en": "Permanent / Regular",
+      "hi": "स्थायी / नियमित"
+    },
+    "contract": {
+      "en": "Contractual / Temporary",
+      "hi": "संविदा / अस्थायी"
+    },
+    "apprentice": {
+      "en": "Apprenticeship / Training",
+      "hi": "अप्रेंटिसशिप / प्रशिक्षण"
+    }
+  },
+  "govt": {
+    "central": {
+      "en": "Central Government",
+      "hi": "केंद्र सरकार"
+    },
+    "psu": {
+      "en": "Central PSU",
+      "hi": "केंद्रीय सार्वजनिक उपक्रम"
+    },
+    "bank": {
+      "en": "Bank / Financial Institution",
+      "hi": "बैंक / वित्तीय संस्थान"
+    },
+    "state": {
+      "en": "State Government",
+      "hi": "राज्य सरकार"
+    }
   }
 }

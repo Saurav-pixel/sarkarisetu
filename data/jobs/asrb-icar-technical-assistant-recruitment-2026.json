@@ -9,34 +9,82 @@
   "postName": "Technical Assistant (T-3) & Senior Technical Assistant (T-4)",
   "advtNo": "",
   "state": "all-india",
-  "qualifications": ["graduate", "diploma"],
-  "branches": ["agriculture", "science", "engineering-any"],
+  "qualifications": [
+    "graduate",
+    "diploma"
+  ],
+  "branches": [
+    "agriculture",
+    "science",
+    "engineering-any"
+  ],
   "postedOn": "2026-12-10",
   "updatedOn": "2026-12-10",
   "startDate": "2026-11-18",
   "lastDate": "2026-12-17",
   "dates": [
-    { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू", "date": "2026-11-18" },
-    { "en": "Last date to apply online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि", "date": "2026-12-17", "time": "11:59 PM" },
-    { "en": "Last date for fee payment", "hi": "शुल्क भुगतान की अंतिम तिथि", "date": "2026-12-17", "time": "11:59 PM" },
-    { "en": "Preliminary CBT", "hi": "प्रारंभिक सीबीटी", "text": "February 2027 (tentative)" }
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-18"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-17",
+      "time": "11:59 PM"
+    },
+    {
+      "en": "Last date for fee payment",
+      "hi": "शुल्क भुगतान की अंतिम तिथि",
+      "date": "2026-12-17",
+      "time": "11:59 PM"
+    },
+    {
+      "en": "Preliminary CBT",
+      "hi": "प्रारंभिक सीबीटी",
+      "text": "February 2027 (tentative)"
+    }
   ],
   "vacancies": {
     "total": 1393,
     "byPost": [
-      { "post": "Technical Assistant (T-3)", "count": 1254 },
-      { "post": "Senior Technical Assistant (T-4)", "count": 139 }
+      {
+        "post": "Technical Assistant (T-3)",
+        "count": 1254
+      },
+      {
+        "post": "Senior Technical Assistant (T-4)",
+        "count": 139
+      }
     ]
   },
   "age": {
-    "min": 21, "max": 30, "asOn": "2026-12-17",
+    "min": 21,
+    "max": 30,
+    "asOn": "2026-12-17",
     "relaxation": [
-      { "cat": "obc", "years": 3 },
-      { "cat": "sc", "years": 5 },
-      { "cat": "st", "years": 5 },
-      { "cat": "pwbd", "years": 10 }
+      {
+        "cat": "obc",
+        "years": 3
+      },
+      {
+        "cat": "sc",
+        "years": 5
+      },
+      {
+        "cat": "st",
+        "years": 5
+      },
+      {
+        "cat": "pwbd",
+        "years": 10
+      }
     ],
-    "note": { "en": "Relaxation as per Government of India rules. PwBD relaxation increases for OBC/SC/ST PwBD candidates.", "hi": "आयु में छूट भारत सरकार के नियमों के अनुसार।" }
+    "note": {
+      "en": "Relaxation as per Government of India rules. PwBD relaxation increases for OBC/SC/ST PwBD candidates.",
+      "hi": "आयु में छूट भारत सरकार के नियमों के अनुसार।"
+    }
   },
   "fee": [],
   "feeNote": {
@@ -60,8 +108,16 @@
     ]
   },
   "selection": {
-    "en": ["Preliminary CBT (qualifying)", "Mains CBT (merit)", "No interview"],
-    "hi": ["प्रारंभिक सीबीटी (क्वालीफाइंग)", "मुख्य सीबीटी (मेरिट)", "कोई साक्षात्कार नहीं"]
+    "en": [
+      "Preliminary CBT (qualifying)",
+      "Mains CBT (merit)",
+      "No interview"
+    ],
+    "hi": [
+      "प्रारंभिक सीबीटी (क्वालीफाइंग)",
+      "मुख्य सीबीटी (मेरिट)",
+      "कोई साक्षात्कार नहीं"
+    ]
   },
   "syllabus": [],
   "syllabusNote": {
@@ -81,5 +137,7 @@
   "verifyNote": {
     "en": "Exam month is reported as February 2027 by most sources. Confirm on asrb.gov.in.",
     "hi": "अधिकांश स्रोतों के अनुसार परीक्षा फरवरी 2027 में होगी। asrb.gov.in पर पुष्टि करें।"
-  }
+  },
+  "jobType": "permanent",
+  "govt": "central"
 }

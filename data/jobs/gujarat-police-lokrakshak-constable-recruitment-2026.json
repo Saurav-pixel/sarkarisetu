@@ -1,0 +1,109 @@
+{
+  "slug": "gujarat-police-lokrakshak-constable-recruitment-2026",
+  "org": "Gujarat Police Recruitment Board (GPRB)",
+  "orgShort": "GPRB",
+  "title": {
+    "en": "Gujarat Police Recruitment 2026 – Lokrakshak (Constable) & Other Posts",
+    "hi": "गुजरात पुलिस भर्ती 2026 – लोकरक्षक (कांस्टेबल) एवं अन्य पद"
+  },
+  "postName": "Unarmed / Armed Lokrakshak, SRPF Constable, Jail Sepoy & other posts",
+  "state": "gujarat",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "12th"
+  ],
+  "branches": [
+    "any"
+  ],
+  "startDate": "2026-11-26",
+  "lastDate": "2026-12-16",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-26"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-16",
+      "time": "11:59 PM"
+    },
+    {
+      "en": "Last date for fee payment",
+      "hi": "शुल्क भुगतान की अंतिम तिथि",
+      "date": "2026-12-19",
+      "text": "11:59 PM"
+    }
+  ],
+  "vacancies": {
+    "total": 13152,
+    "byPost": [
+      {
+        "post": "Lokrakshak cadre",
+        "count": 12752
+      },
+      {
+        "post": "Other posts (PSI etc.)",
+        "count": 400
+      }
+    ]
+  },
+  "age": {
+    "min": 18,
+    "max": 33,
+    "relaxation": [],
+    "note": {
+      "en": "Reported range for constable posts. Exact limits and relaxation are in the detailed advertisement on OJAS.",
+      "hi": "कांस्टेबल पदों के लिए बताई गई सीमा। सटीक आयु व छूट OJAS पर विस्तृत विज्ञापन में।"
+    }
+  },
+  "feeNote": {
+    "en": "Reported: General ₹100 + bank charges; SC/ST/SEBC/EWS/Ex-servicemen nil. Confirm in the official advertisement.",
+    "hi": "बताया गया: सामान्य ₹100 + बैंक शुल्क; SC/ST/SEBC/EWS/पूर्व सैनिक निःशुल्क। आधिकारिक विज्ञापन में पुष्टि करें।"
+  },
+  "eligibility": {
+    "en": [
+      "12th (Higher Secondary) pass or equivalent.",
+      "Physical standards and tests as per GPRB rules."
+    ],
+    "hi": [
+      "12वीं (उच्चतर माध्यमिक) पास या समकक्ष।",
+      "शारीरिक मानक एवं परीक्षण GPRB नियमानुसार।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Physical test",
+      "Written test",
+      "Document verification & medical"
+    ],
+    "hi": [
+      "शारीरिक परीक्षा",
+      "लिखित परीक्षा",
+      "दस्तावेज़ सत्यापन एवं चिकित्सा"
+    ]
+  },
+  "ad": {
+    "en": "Gujarat Police Recruitment Board has invited online applications for over 13,000 posts, mainly Lokrakshak (constable). 12th-pass candidates can apply on ojas.gujarat.gov.in till 16 December 2026 (fee till 19 December).",
+    "hi": "गुजरात पुलिस भर्ती बोर्ड ने 13,000 से अधिक पदों, मुख्यतः लोकरक्षक (कांस्टेबल), के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। 12वीं पास उम्मीदवार 16 दिसंबर 2026 तक ojas.gujarat.gov.in पर आवेदन कर सकते हैं (शुल्क 19 दिसंबर तक)।",
+    "regional": {
+      "lang": "gu",
+      "text": "ગુજરાત પોલીસ ભરતી બોર્ડ (GPRB) દ્વારા મુખ્યત્વે લોકરક્ષક (કોન્સ્ટેબલ) સહિત 13,000 થી વધુ જગ્યાઓ માટે ઓનલાઇન અરજીઓ મંગાવવામાં આવી છે. ધોરણ 12 પાસ ઉમેદવારો 16 ડિસેમ્બર 2026 સુધી ojas.gujarat.gov.in પર અરજી કરી શકે છે. અરજી કરતાં પહેલાં સત્તાવાર જાહેરાત અવશ્ય વાંચો."
+    }
+  },
+  "links": {
+    "official": "https://gprb.gujarat.gov.in",
+    "apply": "https://ojas.gujarat.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Sources disagree on the total (13,152 vs 3,000). The 400 'other posts' figure is the difference between reported totals. Confirm on ojas.gujarat.gov.in.",
+    "hi": "कुल पदों पर स्रोतों में मतभेद (13,152 बनाम 3,000)। ojas.gujarat.gov.in पर पुष्टि करें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

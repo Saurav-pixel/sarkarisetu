@@ -1,0 +1,177 @@
+{
+  "slug": "upsc-nda-na-1-2027",
+  "org": "Union Public Service Commission (UPSC)",
+  "orgShort": "UPSC",
+  "title": {
+    "en": "UPSC NDA & NA (I) 2027 – 394 Vacancies, Apply Online",
+    "hi": "UPSC NDA एवं NA (I) 2027 – 394 पद, ऑनलाइन आवेदन"
+  },
+  "postName": "National Defence Academy & Naval Academy (159th NDA Course, 121st INAC)",
+  "state": "all-india",
+  "govt": "central",
+  "jobType": "permanent",
+  "qualifications": [
+    "12th"
+  ],
+  "branches": [
+    "science",
+    "any"
+  ],
+  "startDate": "2026-12-02",
+  "lastDate": "2026-12-22",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-12-02"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-22",
+      "time": "6:00 PM"
+    },
+    {
+      "en": "Written examination",
+      "hi": "लिखित परीक्षा",
+      "date": "2027-04-11"
+    },
+    {
+      "en": "Course commences",
+      "hi": "कोर्स प्रारंभ",
+      "date": "2028-01-01"
+    }
+  ],
+  "vacancies": {
+    "total": 394,
+    "byPost": [
+      {
+        "post": "Men",
+        "count": 370
+      },
+      {
+        "post": "Women",
+        "count": 24
+      }
+    ]
+  },
+  "age": {
+    "note": {
+      "en": "Candidates must be born within the date range given in the notification (usually about 16½ to 19½ years of age). Unmarried candidates only.",
+      "hi": "जन्म तिथि अधिसूचना में दी गई सीमा के भीतर होनी चाहिए (आमतौर पर लगभग 16½ से 19½ वर्ष)। केवल अविवाहित उम्मीदवार।"
+    },
+    "relaxation": []
+  },
+  "fee": [
+    {
+      "cat": "general",
+      "amount": "₹100"
+    },
+    {
+      "cat": "obc",
+      "amount": "₹100"
+    },
+    {
+      "cat": "ews",
+      "amount": "₹100"
+    },
+    {
+      "cat": "sc",
+      "amount": "Nil"
+    },
+    {
+      "cat": "st",
+      "amount": "Nil"
+    },
+    {
+      "cat": "women",
+      "amount": "Nil"
+    },
+    {
+      "cat": "all",
+      "label": {
+        "en": "Sons of JCOs / NCOs / ORs",
+        "hi": "JCO / NCO / OR के पुत्र"
+      },
+      "amount": "Nil"
+    }
+  ],
+  "feeNote": {
+    "en": "Pay online.",
+    "hi": "ऑनलाइन भुगतान।"
+  },
+  "salary": [
+    "Stipend during training; Level-10 pay (₹56,100 onwards) on commissioning"
+  ],
+  "eligibility": {
+    "en": [
+      "Army Wing: 12th pass (any stream) or appearing.",
+      "Air Force, Navy and Naval Academy: 12th with Physics and Mathematics, or appearing."
+    ],
+    "hi": [
+      "थल सेना विंग: 12वीं पास (कोई भी विषय) या परीक्षा में शामिल।",
+      "वायु सेना, नौसेना एवं नेवल अकादमी: भौतिकी और गणित के साथ 12वीं, या परीक्षा में शामिल।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Written exam (Mathematics + General Ability Test)",
+      "SSB Interview",
+      "Medical examination"
+    ],
+    "hi": [
+      "लिखित परीक्षा (गणित + सामान्य योग्यता परीक्षा)",
+      "SSB साक्षात्कार",
+      "चिकित्सा परीक्षा"
+    ]
+  },
+  "syllabus": [
+    {
+      "stage": "Paper I – Mathematics (300 marks, 2½ hours)",
+      "items": [
+        "Algebra",
+        "Matrices & Determinants",
+        "Trigonometry",
+        "Analytical Geometry (2D & 3D)",
+        "Differential & Integral Calculus",
+        "Vector Algebra",
+        "Statistics & Probability"
+      ]
+    },
+    {
+      "stage": "Paper II – General Ability Test (600 marks, 2½ hours)",
+      "items": [
+        "English (200 marks): grammar, vocabulary, comprehension",
+        "General Knowledge (400 marks): Physics, Chemistry, General Science, History & Freedom Movement, Geography, Current Events"
+      ]
+    },
+    {
+      "stage": "SSB Interview (900 marks)",
+      "items": [
+        "Officer Intelligence Rating test, Picture Perception & Discussion",
+        "Psychology tests, Group tests, Personal interview, Conference"
+      ]
+    }
+  ],
+  "syllabusNote": {
+    "en": "Standard NDA pattern; confirm in the 2027 notification.",
+    "hi": "मानक NDA पैटर्न; 2027 अधिसूचना में पुष्टि करें।"
+  },
+  "ad": {
+    "en": "UPSC has notified the NDA & NA (I) 2027 examination for 394 vacancies (370 men, 24 women) in the 159th NDA Course and 121st INAC. Unmarried 12th-pass or appearing candidates can apply on upsconline.gov.in till 22 December 2026. The written exam is on 11 April 2027.",
+    "hi": "UPSC ने NDA एवं NA (I) 2027 परीक्षा के लिए 394 पदों (370 पुरुष, 24 महिला) की अधिसूचना जारी की है। 12वीं पास या परीक्षा में शामिल अविवाहित उम्मीदवार 22 दिसंबर 2026 तक upsconline.gov.in पर आवेदन कर सकते हैं। लिखित परीक्षा 11 अप्रैल 2027 को होगी।"
+  },
+  "links": {
+    "official": "https://upsc.gov.in",
+    "apply": "https://upsconline.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Vacancies are provisional. Check the exact date-of-birth range in the official notification.",
+    "hi": "रिक्तियां अस्थायी हैं। जन्म तिथि सीमा आधिकारिक अधिसूचना में देखें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

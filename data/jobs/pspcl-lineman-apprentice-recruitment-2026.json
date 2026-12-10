@@ -1,0 +1,121 @@
+{
+  "slug": "pspcl-lineman-apprentice-recruitment-2026",
+  "org": "Punjab State Power Corporation Ltd (PSPCL)",
+  "orgShort": "PSPCL",
+  "title": {
+    "en": "PSPCL Lineman Apprentice Recruitment 2026-27 – 2500 Seats (ITI)",
+    "hi": "PSPCL लाइनमैन अप्रेंटिस भर्ती 2026-27 – 2500 सीटें (आईटीआई)"
+  },
+  "postName": "Apprentice Lineman",
+  "advtNo": "01/Apprenticelineman/2026-27",
+  "state": "punjab",
+  "govt": "state",
+  "jobType": "apprentice",
+  "qualifications": [
+    "iti"
+  ],
+  "branches": [
+    "iti-trades",
+    "electrical"
+  ],
+  "startDate": "2026-12-01",
+  "lastDate": "2026-12-29",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-12-01"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-29"
+    },
+    {
+      "en": "Last date for fee payment",
+      "hi": "शुल्क भुगतान की अंतिम तिथि",
+      "date": "2026-12-31"
+    }
+  ],
+  "vacancies": {
+    "total": 2500,
+    "byPost": [
+      {
+        "post": "PSPCL",
+        "count": 2400
+      },
+      {
+        "post": "PSTCL",
+        "count": 100
+      }
+    ]
+  },
+  "age": {
+    "min": 18,
+    "asOn": "2026-01-01",
+    "relaxation": [],
+    "note": {
+      "en": "No upper age limit was reported. Confirm in the notification.",
+      "hi": "कोई अधिकतम आयु सीमा नहीं बताई गई। अधिसूचना में पुष्टि करें।"
+    }
+  },
+  "fee": [
+    {
+      "cat": "general",
+      "amount": "₹1,416 (incl. 18% GST)"
+    },
+    {
+      "cat": "bc",
+      "amount": "₹1,416"
+    },
+    {
+      "cat": "sc",
+      "amount": "₹708"
+    },
+    {
+      "cat": "pwbd",
+      "amount": "₹708"
+    }
+  ],
+  "salary": [
+    "Stipend ₹10,560 per month; training period 1 year"
+  ],
+  "eligibility": {
+    "en": [
+      "ITI in Wireman or Electrician trade (result-awaited candidates may apply)."
+    ],
+    "hi": [
+      "वायरमैन या इलेक्ट्रीशियन ट्रेड में आईटीआई (परिणाम की प्रतीक्षा वाले भी आवेदन कर सकते हैं)।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Online test",
+      "Document verification"
+    ],
+    "hi": [
+      "ऑनलाइन परीक्षा",
+      "दस्तावेज़ सत्यापन"
+    ]
+  },
+  "ad": {
+    "en": "Punjab State Power Corporation (PSPCL) has invited online applications for 2,500 Lineman apprentice seats for 2026-27. ITI (Wireman/Electrician) candidates can apply on recruitment.pspcl.in till 29 December 2026. Stipend is ₹10,560 per month.",
+    "hi": "पंजाब स्टेट पावर कॉर्पोरेशन (PSPCL) ने 2026-27 के लिए लाइनमैन अप्रेंटिस की 2,500 सीटों हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। आईटीआई (वायरमैन/इलेक्ट्रीशियन) उम्मीदवार 29 दिसंबर 2026 तक recruitment.pspcl.in पर आवेदन कर सकते हैं। मासिक वजीफा ₹10,560।",
+    "regional": {
+      "lang": "pa",
+      "text": "ਪੰਜਾਬ ਸਟੇਟ ਪਾਵਰ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟੇਡ (PSPCL) ਨੇ ਸਾਲ 2026-27 ਲਈ ਲਾਈਨਮੈਨ ਟ੍ਰੇਡ ਵਿੱਚ 2,500 ਅਪ੍ਰੈਂਟਿਸ ਸੀਟਾਂ ਲਈ ਆਨਲਾਈਨ ਅਰਜ਼ੀਆਂ ਮੰਗੀਆਂ ਹਨ। ਵਾਇਰਮੈਨ ਜਾਂ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ ਟ੍ਰੇਡ ਵਿੱਚ ITI ਪਾਸ ਉਮੀਦਵਾਰ 29 ਦਸੰਬਰ 2026 ਤੱਕ recruitment.pspcl.in 'ਤੇ ਅਰਜ਼ੀ ਦੇ ਸਕਦੇ ਹਨ। ਸਿਖਲਾਈ ਦੌਰਾਨ ₹10,560 ਮਹੀਨਾਵਾਰ ਵਜ਼ੀਫ਼ਾ ਮਿਲੇਗਾ।"
+    }
+  },
+  "links": {
+    "official": "https://pspcl.in",
+    "apply": "https://recruitment.pspcl.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Registration on apprenticeshipindia.gov.in may also be required. Check the notice.",
+    "hi": "apprenticeshipindia.gov.in पर पंजीकरण भी आवश्यक हो सकता है। सूचना देखें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10"
+}

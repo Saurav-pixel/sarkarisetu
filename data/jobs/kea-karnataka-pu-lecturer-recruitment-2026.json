@@ -1,0 +1,111 @@
+{
+  "slug": "kea-karnataka-pu-lecturer-recruitment-2026",
+  "org": "Karnataka Examinations Authority (KEA)",
+  "orgShort": "KEA",
+  "title": {
+    "en": "KEA Karnataka PU Lecturer Recruitment 2026 – 778 Posts",
+    "hi": "KEA कर्नाटक PU लेक्चरर भर्ती 2026 – 778 पद"
+  },
+  "postName": "Pre-University Lecturer (Group B), 13 subjects",
+  "state": "karnataka",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "postgraduate",
+    "teaching"
+  ],
+  "branches": [
+    "science",
+    "commerce",
+    "arts",
+    "computer-science"
+  ],
+  "startDate": "2026-11-26",
+  "lastDate": "2026-12-25",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-26"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-25"
+    }
+  ],
+  "vacancies": {
+    "total": 778,
+    "byPost": [
+      {
+        "post": "Regular posts (Residual Parent Cadre)",
+        "count": 773
+      },
+      {
+        "post": "Backlog posts",
+        "count": 5
+      }
+    ]
+  },
+  "fee": [
+    {
+      "cat": "general",
+      "amount": "₹750 (GM, 2A, 2B, 3A, 3B)"
+    },
+    {
+      "cat": "sc",
+      "amount": "₹500"
+    },
+    {
+      "cat": "st",
+      "amount": "₹500"
+    },
+    {
+      "cat": "all",
+      "label": {
+        "en": "Category-I",
+        "hi": "श्रेणी-I"
+      },
+      "amount": "₹500"
+    }
+  ],
+  "age": {
+    "relaxation": [],
+    "note": {
+      "en": "Sources disagree (21–40 years, or up to 45 by category). Check the notification.",
+      "hi": "स्रोतों में मतभेद (21–40 वर्ष, या वर्ग अनुसार 45 तक)। अधिसूचना देखें।"
+    }
+  },
+  "salary": [
+    "₹69,250 – ₹1,34,200 + allowances"
+  ],
+  "eligibility": {
+    "en": [
+      "Master's degree in the relevant subject (and B.Ed where required). Subject-wise rules are in the notification."
+    ],
+    "hi": [
+      "संबंधित विषय में स्नातकोत्तर (और जहां आवश्यक हो B.Ed)। विषयवार नियम अधिसूचना में।"
+    ]
+  },
+  "ad": {
+    "en": "Karnataka Examinations Authority has notified 778 Pre-University Lecturer posts in 13 subjects. Postgraduates can apply on cetonline.karnataka.gov.in/kea till 25 December 2026. Pay scale ₹69,250–1,34,200.",
+    "hi": "कर्नाटक परीक्षा प्राधिकरण ने 13 विषयों में प्री-यूनिवर्सिटी लेक्चरर के 778 पदों की अधिसूचना जारी की है। स्नातकोत्तर उम्मीदवार 25 दिसंबर 2026 तक cetonline.karnataka.gov.in/kea पर आवेदन कर सकते हैं। वेतनमान ₹69,250–1,34,200।",
+    "regional": {
+      "lang": "kn",
+      "text": "ಕರ್ನಾಟಕ ಪರೀಕ್ಷಾ ಪ್ರಾಧಿಕಾರ (ಕೆಇಎ) 13 ವಿಷಯಗಳಲ್ಲಿ 778 ಪದವಿ ಪೂರ್ವ ಉಪನ್ಯಾಸಕರ ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಆಹ್ವಾನಿಸಿದೆ. ಅರ್ಹ ಸ್ನಾತಕೋತ್ತರ ಅಭ್ಯರ್ಥಿಗಳು 25 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ cetonline.karnataka.gov.in/kea ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ವೇತನ ಶ್ರೇಣಿ ₹69,250 – ₹1,34,200."
+    }
+  },
+  "links": {
+    "official": "https://cetonline.karnataka.gov.in/kea",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://cetonline.karnataka.gov.in/kea"
+  },
+  "verifyNote": {
+    "en": "A separate notification for 36 Kalyana-Karnataka posts is reported. Check which applies to you.",
+    "hi": "कल्याण-कर्नाटक के 36 पदों की अलग अधिसूचना बताई गई है। अपने लिए लागू अधिसूचना देखें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "iocl-panipat-refinery-apprentice-recruitment-2026",
+  "org": "Indian Oil Corporation Ltd (IOCL), Panipat Refinery",
+  "orgShort": "IOCL",
+  "title": {
+    "en": "IOCL Panipat Refinery Apprentice Recruitment 2026 – 324 Trade & Technician Apprentices",
+    "hi": "IOCL पानीपत रिफाइनरी अप्रेंटिस भर्ती 2026 – 324 ट्रेड एवं तकनीशियन अप्रेंटिस"
+  },
+  "postName": "Trade Apprentice & Technician Apprentice",
+  "advtNo": "PR/P/Apprentice/61(2026-27)",
+  "state": "haryana",
+  "govt": "psu",
+  "jobType": "apprentice",
+  "qualifications": [
+    "10th",
+    "iti",
+    "diploma",
+    "graduate"
+  ],
+  "branches": [
+    "iti-trades",
+    "engineering-any"
+  ],
+  "lastDate": "2026-12-20",
+  "dates": [
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-20"
+    }
+  ],
+  "vacancies": {
+    "total": 324,
+    "byPost": [
+      {
+        "post": "Trade Apprentice",
+        "count": 153
+      },
+      {
+        "post": "Technician Apprentice",
+        "count": 171
+      }
+    ]
+  },
+  "age": {
+    "min": 18,
+    "max": 24,
+    "asOn": "2026-11-30",
+    "relaxation": [
+      {
+        "cat": "obc",
+        "years": 3
+      },
+      {
+        "cat": "sc",
+        "years": 5
+      },
+      {
+        "cat": "st",
+        "years": 5
+      },
+      {
+        "cat": "pwbd",
+        "years": 10
+      }
+    ],
+    "note": {
+      "en": "Relaxation as per Government of India rules.",
+      "hi": "आयु छूट भारत सरकार के नियमों के अनुसार।"
+    }
+  },
+  "salary": [
+    "Stipend as per Apprentices Act"
+  ],
+  "eligibility": {
+    "en": [
+      "Trade Apprentice: 10th pass + ITI in the relevant trade (some trades need 12th or graduation).",
+      "Technician Apprentice: Diploma in the relevant engineering branch."
+    ],
+    "hi": [
+      "ट्रेड अप्रेंटिस: 10वीं पास + संबंधित ट्रेड में आईटीआई (कुछ ट्रेड में 12वीं या स्नातक)।",
+      "तकनीशियन अप्रेंटिस: संबंधित इंजीनियरिंग शाखा में डिप्लोमा।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Merit based on qualifying marks – no written exam",
+      "Document verification & medical"
+    ],
+    "hi": [
+      "योग्यता अंकों के आधार पर मेरिट – कोई लिखित परीक्षा नहीं",
+      "दस्तावेज़ सत्यापन एवं चिकित्सा"
+    ]
+  },
+  "ad": {
+    "en": "Indian Oil's Panipat Refinery is engaging 324 apprentices (153 Trade, 171 Technician). ITI, diploma and graduate candidates aged 18–24 can apply till 20 December 2026. Selection is on academic merit; there is no written exam.",
+    "hi": "इंडियन ऑयल की पानीपत रिफाइनरी 324 अप्रेंटिस (153 ट्रेड, 171 तकनीशियन) की भर्ती कर रही है। 18–24 वर्ष के आईटीआई, डिप्लोमा और स्नातक उम्मीदवार 20 दिसंबर 2026 तक आवेदन कर सकते हैं। चयन शैक्षणिक मेरिट पर होगा, लिखित परीक्षा नहीं।"
+  },
+  "links": {
+    "official": "https://iocl.com",
+    "notification": "",
+    "syllabus": "",
+    "apply": "https://iocl.com"
+  },
+  "verifyNote": {
+    "en": "Trade-wise counts differ between sources. Check the official notice on iocl.com.",
+    "hi": "ट्रेड-वार संख्या स्रोतों में अलग है। iocl.com पर आधिकारिक सूचना देखें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10"
+}

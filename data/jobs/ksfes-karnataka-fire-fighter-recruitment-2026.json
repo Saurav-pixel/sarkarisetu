@@ -1,0 +1,112 @@
+{
+  "slug": "ksfes-karnataka-fire-fighter-recruitment-2026",
+  "org": "Karnataka State Fire & Emergency Services (KSFES)",
+  "orgShort": "KSFES",
+  "title": {
+    "en": "KSFES Karnataka Fire Fighter Recruitment 2026 – 460 Posts",
+    "hi": "KSFES कर्नाटक फायर फाइटर भर्ती 2026 – 460 पद"
+  },
+  "postName": "Fire Fighter (and 16 Fire Station Officer posts)",
+  "state": "karnataka",
+  "govt": "state",
+  "jobType": "permanent",
+  "qualifications": [
+    "10th"
+  ],
+  "branches": [
+    "any"
+  ],
+  "startDate": "2026-11-23",
+  "lastDate": "2026-12-22",
+  "dates": [
+    {
+      "en": "Online application starts",
+      "hi": "ऑनलाइन आवेदन शुरू",
+      "date": "2026-11-23"
+    },
+    {
+      "en": "Last date to apply online",
+      "hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+      "date": "2026-12-22"
+    },
+    {
+      "en": "Last date for fee payment",
+      "hi": "शुल्क भुगतान की अंतिम तिथि",
+      "date": "2026-12-23"
+    },
+    {
+      "en": "Compulsory Kannada Language Test",
+      "hi": "अनिवार्य कन्नड़ भाषा परीक्षा",
+      "date": "2027-01-08"
+    }
+  ],
+  "vacancies": {
+    "total": 476,
+    "byPost": [
+      {
+        "post": "Fire Fighter",
+        "count": 460
+      },
+      {
+        "post": "Fire Station Officer",
+        "count": 16
+      }
+    ]
+  },
+  "age": {
+    "min": 18,
+    "relaxation": [],
+    "note": {
+      "en": "Maximum age is reported as 31 or 33 years by different sources; check the notification.",
+      "hi": "अधिकतम आयु विभिन्न स्रोतों में 31 या 33 वर्ष; अधिसूचना देखें।"
+    }
+  },
+  "salary": [
+    "Fire Fighter: ₹37,500 – ₹76,100"
+  ],
+  "eligibility": {
+    "en": [
+      "Fire Fighter: SSLC (10th) pass.",
+      "Fire Station Officer: Science graduation with Chemistry.",
+      "Reported as for male candidates only."
+    ],
+    "hi": [
+      "फायर फाइटर: SSLC (10वीं) पास।",
+      "फायर स्टेशन ऑफिसर: रसायन विज्ञान सहित विज्ञान स्नातक।",
+      "केवल पुरुष उम्मीदवार (बताया गया)।"
+    ]
+  },
+  "selection": {
+    "en": [
+      "Shortlisting on SSLC marks",
+      "Physical Standard & Endurance Tests",
+      "Medical exam & document verification"
+    ],
+    "hi": [
+      "SSLC अंकों पर शॉर्टलिस्टिंग",
+      "शारीरिक मानक एवं सहनशक्ति परीक्षा",
+      "चिकित्सा व दस्तावेज़ सत्यापन"
+    ]
+  },
+  "ad": {
+    "en": "Karnataka State Fire & Emergency Services is recruiting 460 Fire Fighters (plus 16 Fire Station Officers). SSLC-pass candidates can apply through the KEA portal till 22 December 2026. Pay scale ₹37,500–76,100.",
+    "hi": "कर्नाटक राज्य अग्निशमन एवं आपातकालीन सेवाएं 460 फायर फाइटर (और 16 फायर स्टेशन ऑफिसर) की भर्ती कर रही है। SSLC पास उम्मीदवार 22 दिसंबर 2026 तक KEA पोर्टल से आवेदन कर सकते हैं। वेतनमान ₹37,500–76,100।",
+    "regional": {
+      "lang": "kn",
+      "text": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಅಗ್ನಿಶಾಮಕ ಮತ್ತು ತುರ್ತು ಸೇವೆಗಳ ಇಲಾಖೆಯು 460 ಅಗ್ನಿಶಾಮಕ (ಫೈರ್ ಫೈಟರ್) ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಆಹ್ವಾನಿಸಿದೆ. ಎಸ್.ಎಸ್.ಎಲ್.ಸಿ. ಉತ್ತೀರ್ಣರಾದ ಅಭ್ಯರ್ಥಿಗಳು 22 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಕೆಇಎ ಪೋರ್ಟಲ್ ಮೂಲಕ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯನ್ನು ಓದಿ."
+    }
+  },
+  "links": {
+    "official": "https://ksfes.karnataka.gov.in",
+    "apply": "https://cetonline.karnataka.gov.in/kea",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Fee amounts and exact age limit were not available. Read the official notification.",
+    "hi": "शुल्क व सटीक आयु सीमा उपलब्ध नहीं। आधिकारिक अधिसूचना पढ़ें।"
+  },
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "advtNo": ""
+}
