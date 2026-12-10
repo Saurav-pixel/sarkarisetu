@@ -1,0 +1,57 @@
+{
+  "slug": "rssb-rajasthan-junior-engineer-recruitment-2026",
+  "org": "Rajasthan Staff Selection Board (RSSB)",
+  "orgShort": "RSSB",
+  "title": {
+    "en": "RSSB Rajasthan Junior Engineer (JEN) Recruitment 2026 – 1909 Posts (Revised)",
+    "hi": "RSSB राजस्थान कनिष्ठ अभियंता (JEN) भर्ती 2026 – 1909 पद (संशोधित)"
+  },
+  "postName": "Junior Engineer (Civil / Electrical / Mechanical)",
+  "advtNo": "",
+  "state": "rajasthan",
+  "qualifications": ["diploma", "btech"],
+  "branches": ["civil", "electrical", "mechanical"],
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "startDate": "2026-11-18",
+  "lastDate": "2026-12-17",
+  "dates": [
+    { "en": "Revised notification", "hi": "संशोधित अधिसूचना", "date": "2026-11-17" },
+    { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू", "date": "2026-11-18" },
+    { "en": "Last date to apply online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि", "date": "2026-12-17" },
+    { "en": "Correction window", "hi": "सुधार विंडो", "text": "22 – 31 December 2026" }
+  ],
+  "vacancies": { "total": 1909, "byPost": [ { "post": "Junior Engineer (various departments & branches)", "count": 1909 } ] },
+  "age": {
+    "min": 18, "max": 40, "asOn": "2027-01-01",
+    "relaxation": [],
+    "note": { "en": "Category-wise relaxation (SC/ST/OBC/EWS/Women/PwBD) is as per Rajasthan Government rules and differs by post. Check the notification.", "hi": "वर्गवार आयु छूट (SC/ST/OBC/EWS/महिला/दिव्यांग) राजस्थान सरकार के नियमों के अनुसार है और पद के अनुसार अलग है। अधिसूचना देखें।" }
+  },
+  "fee": [],
+  "feeNote": {
+    "en": "RSSB charges a one-time registration (OTR) fee. We could not confirm the fee for this revised notice; see the official notification.",
+    "hi": "RSSB एकमुश्त पंजीकरण (OTR) शुल्क लेता है। इस संशोधित अधिसूचना का शुल्क आधिकारिक अधिसूचना में देखें।"
+  },
+  "salary": ["As per Rajasthan Pay Matrix (see notification)"],
+  "eligibility": {
+    "en": ["Diploma or Degree in the relevant branch of Engineering (Civil / Electrical / Mechanical, as per post).", "Working knowledge of Hindi in Devanagari script and knowledge of Rajasthani culture (as per RSSB rules)."],
+    "hi": ["संबंधित शाखा (सिविल / इलेक्ट्रिकल / मैकेनिकल, पद अनुसार) में इंजीनियरिंग डिप्लोमा या डिग्री।", "देवनागरी लिपि में हिंदी का ज्ञान और राजस्थानी संस्कृति का ज्ञान (RSSB नियमानुसार)।"]
+  },
+  "selection": { "en": ["Written Examination", "Document Verification"], "hi": ["लिखित परीक्षा", "दस्तावेज़ सत्यापन"] },
+  "syllabus": [],
+  "syllabusNote": { "en": "Branch-wise syllabus is published by RSSB with the notification.", "hi": "शाखावार पाठ्यक्रम RSSB द्वारा अधिसूचना के साथ जारी किया जाता है।" },
+  "ad": {
+    "en": "Rajasthan Staff Selection Board (RSSB) has released a revised notification for 1,909 Junior Engineer posts. Diploma or degree holders in Civil, Electrical or Mechanical Engineering aged 18–40 (as on 1 January 2027) can apply through SSO Rajasthan till 17 December 2026.",
+    "hi": "राजस्थान कर्मचारी चयन बोर्ड (RSSB) ने कनिष्ठ अभियंता के 1,909 पदों के लिए संशोधित अधिसूचना जारी की है। सिविल, इलेक्ट्रिकल या मैकेनिकल इंजीनियरिंग में डिप्लोमा/डिग्री धारक, जिनकी आयु 18–40 वर्ष (1 जनवरी 2027 को) है, 17 दिसंबर 2026 तक SSO राजस्थान पोर्टल से आवेदन कर सकते हैं।"
+  },
+  "links": {
+    "apply": "https://sso.rajasthan.gov.in",
+    "official": "https://rssb.rajasthan.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "An earlier 2026 JE notice was for 874 posts (closed 14 Sep 2026). The revised count of 1,909 posts comes from news reports; confirm on rssb.rajasthan.gov.in.",
+    "hi": "2026 की पहली JE अधिसूचना 874 पदों की थी (14 सितंबर 2026 को बंद)। 1,909 पदों की संशोधित संख्या समाचार रिपोर्टों से है; rssb.rajasthan.gov.in पर पुष्टि करें।"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "asrb-icar-technical-assistant-recruitment-2026",
+  "org": "Agricultural Scientists Recruitment Board (ASRB), ICAR",
+  "orgShort": "ASRB ICAR",
+  "title": {
+    "en": "ASRB ICAR Technical Assistant (T-3) & Senior Technical Assistant (T-4) Recruitment 2026 – 1393 Posts",
+    "hi": "ASRB ICAR तकनीकी सहायक (T-3) एवं वरिष्ठ तकनीकी सहायक (T-4) भर्ती 2026 – 1393 पद"
+  },
+  "postName": "Technical Assistant (T-3) & Senior Technical Assistant (T-4)",
+  "advtNo": "",
+  "state": "all-india",
+  "qualifications": ["graduate", "diploma"],
+  "branches": ["agriculture", "science", "engineering-any"],
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "startDate": "2026-11-18",
+  "lastDate": "2026-12-17",
+  "dates": [
+    { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू", "date": "2026-11-18" },
+    { "en": "Last date to apply online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि", "date": "2026-12-17", "time": "11:59 PM" },
+    { "en": "Last date for fee payment", "hi": "शुल्क भुगतान की अंतिम तिथि", "date": "2026-12-17", "time": "11:59 PM" },
+    { "en": "Preliminary CBT", "hi": "प्रारंभिक सीबीटी", "text": "February 2027 (tentative)" }
+  ],
+  "vacancies": {
+    "total": 1393,
+    "byPost": [
+      { "post": "Technical Assistant (T-3)", "count": 1254 },
+      { "post": "Senior Technical Assistant (T-4)", "count": 139 }
+    ]
+  },
+  "age": {
+    "min": 21, "max": 30, "asOn": "2026-12-17",
+    "relaxation": [
+      { "cat": "obc", "years": 3 },
+      { "cat": "sc", "years": 5 },
+      { "cat": "st", "years": 5 },
+      { "cat": "pwbd", "years": 10 }
+    ],
+    "note": { "en": "Relaxation as per Government of India rules. PwBD relaxation increases for OBC/SC/ST PwBD candidates.", "hi": "आयु में छूट भारत सरकार के नियमों के अनुसार।" }
+  },
+  "fee": [],
+  "feeNote": {
+    "en": "The fee amount was not confirmed in the sources we checked. See the official notification. Fee is payable only through Bharatkosh (bharatkosh.gov.in).",
+    "hi": "शुल्क की राशि के लिए आधिकारिक अधिसूचना देखें। भुगतान केवल भारतकोश (bharatkosh.gov.in) के माध्यम से।"
+  },
+  "salary": [
+    "T-3: Pay Level-5 (₹29,200 – ₹92,300)",
+    "T-4: Pay Level-6 (₹35,400 – ₹1,12,400)"
+  ],
+  "eligibility": {
+    "en": [
+      "Bachelor's degree in the relevant discipline for most functional groups.",
+      "Diploma holders are eligible only for the four engineering Workshop Staff functional groups.",
+      "Qualification must be completed on or before 17 December 2026."
+    ],
+    "hi": [
+      "अधिकांश फंक्शनल ग्रुप के लिए संबंधित विषय में स्नातक डिग्री।",
+      "डिप्लोमा धारक केवल चार इंजीनियरिंग वर्कशॉप स्टाफ ग्रुप के लिए पात्र।",
+      "योग्यता 17 दिसंबर 2026 तक पूरी होनी चाहिए।"
+    ]
+  },
+  "selection": {
+    "en": ["Preliminary CBT (qualifying)", "Mains CBT (merit)", "No interview"],
+    "hi": ["प्रारंभिक सीबीटी (क्वालीफाइंग)", "मुख्य सीबीटी (मेरिट)", "कोई साक्षात्कार नहीं"]
+  },
+  "syllabus": [],
+  "syllabusNote": {
+    "en": "The syllabus differs for each functional group and is given in the official notification on asrb.gov.in.",
+    "hi": "हर फंक्शनल ग्रुप का पाठ्यक्रम अलग है और asrb.gov.in पर आधिकारिक अधिसूचना में दिया गया है।"
+  },
+  "ad": {
+    "en": "The Agricultural Scientists Recruitment Board (ASRB) has invited online applications for 1,393 posts of Technical Assistant (T-3) and Senior Technical Assistant (T-4) in ICAR institutes across India. Graduates in relevant disciplines (and diploma holders for engineering workshop groups) aged 21–30 years can apply on asrb.gov.in till 17 December 2026.",
+    "hi": "कृषि वैज्ञानिक भर्ती बोर्ड (ASRB) ने देशभर के ICAR संस्थानों में तकनीकी सहायक (T-3) और वरिष्ठ तकनीकी सहायक (T-4) के 1,393 पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। संबंधित विषय में स्नातक (और इंजीनियरिंग वर्कशॉप ग्रुप के लिए डिप्लोमा धारक), जिनकी आयु 21–30 वर्ष है, 17 दिसंबर 2026 तक asrb.gov.in पर आवेदन कर सकते हैं।"
+  },
+  "links": {
+    "apply": "https://asrb.gov.in",
+    "official": "https://asrb.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Exam month is reported as February 2027 by most sources. Confirm on asrb.gov.in.",
+    "hi": "अधिकांश स्रोतों के अनुसार परीक्षा फरवरी 2027 में होगी। asrb.gov.in पर पुष्टि करें।"
+  }
+}

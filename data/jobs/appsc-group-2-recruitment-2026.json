@@ -1,0 +1,75 @@
+{
+  "slug": "appsc-group-2-recruitment-2026",
+  "org": "Andhra Pradesh Public Service Commission (APPSC)",
+  "orgShort": "APPSC",
+  "title": {
+    "en": "APPSC Group 2 Recruitment 2026 – 720 Executive & Non-Executive Posts",
+    "hi": "APPSC ग्रुप 2 भर्ती 2026 – 720 कार्यकारी एवं गैर-कार्यकारी पद"
+  },
+  "postName": "Group-II Services (Deputy Tahsildar, Sub-Registrar, Excise SI, Assistant Section Officer & others)",
+  "advtNo": "",
+  "state": "andhra-pradesh",
+  "qualifications": ["graduate"],
+  "branches": ["any"],
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "startDate": "2026-11-10",
+  "lastDate": "2026-12-11",
+  "dates": [
+    { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू", "date": "2026-11-10" },
+    { "en": "Last date to apply online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि", "date": "2026-12-11", "time": "11:59 PM" },
+    { "en": "Preliminary (Screening) Test", "hi": "प्रारंभिक (स्क्रीनिंग) परीक्षा", "date": "2027-02-21" }
+  ],
+  "vacancies": {
+    "total": 720,
+    "byPost": [
+      { "post": "Executive posts", "count": 471 },
+      { "post": "Non-Executive posts", "count": 249 }
+    ]
+  },
+  "age": {
+    "min": 18, "max": 42, "asOn": "2026-07-01",
+    "relaxation": [
+      { "cat": "sc", "years": 5 }, { "cat": "st", "years": 5 },
+      { "cat": "bc", "years": 5 }, { "cat": "ews", "years": 5 },
+      { "cat": "pwbd", "years": 10 }
+    ],
+    "note": { "en": "Minimum age is 18, 20 or 21 and maximum age 30 to 44 depending on the post. 18–42 is the general range; check your post in the detailed notification.", "hi": "पद के अनुसार न्यूनतम आयु 18, 20 या 21 और अधिकतम 30 से 44 वर्ष। अपने पद की आयु विस्तृत अधिसूचना में देखें।" }
+  },
+  "fee": [
+    { "cat": "general", "amount": "₹330 (₹250 processing + ₹80 exam fee)" },
+    { "cat": "all", "label": { "en": "Exam-fee exempted categories (SC/ST/BC/PwBD/ExSM, as per notification)", "hi": "परीक्षा शुल्क से छूट वाले वर्ग (अधिसूचना अनुसार)" }, "amount": "₹250 (processing fee only)" }
+  ],
+  "feeNote": { "en": "Pay online through the APPSC OTPR portal.", "hi": "भुगतान APPSC OTPR पोर्टल से ऑनलाइन।" },
+  "salary": ["As per AP Revised Pay Scales (varies by post)"],
+  "eligibility": {
+    "en": ["Bachelor's degree from a recognised university. Some posts need specific degrees (see notification).", "One Time Profile Registration (OTPR) on psc.ap.gov.in is required."],
+    "hi": ["किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक डिग्री। कुछ पदों के लिए विशेष डिग्री आवश्यक (अधिसूचना देखें)।", "psc.ap.gov.in पर वन टाइम प्रोफाइल रजिस्ट्रेशन (OTPR) आवश्यक।"]
+  },
+  "selection": {
+    "en": ["Preliminary (Screening) Test – objective", "Main Examination", "Computer Proficiency Test (for certain posts)", "Document Verification"],
+    "hi": ["प्रारंभिक (स्क्रीनिंग) परीक्षा – वस्तुनिष्ठ", "मुख्य परीक्षा", "कंप्यूटर दक्षता परीक्षा (कुछ पदों के लिए)", "दस्तावेज़ सत्यापन"]
+  },
+  "syllabus": [
+    { "stage": "Preliminary (pattern of previous cycle)", "items": ["Indian History (with Andhra Pradesh focus)", "Geography – India & Andhra Pradesh", "Indian Society", "Current Affairs (regional, national, international)", "Mental Ability & Reasoning"] }
+  ],
+  "syllabusNote": { "en": "Pattern shown is from the previous Group-II cycle. Confirm the 2026 syllabus in the detailed notification.", "hi": "दिखाया गया पैटर्न पिछले ग्रुप-II चक्र का है। 2026 का पाठ्यक्रम विस्तृत अधिसूचना में देखें।" },
+  "ad": {
+    "en": "Andhra Pradesh Public Service Commission (APPSC) has notified 720 Group-II posts (471 Executive and 249 Non-Executive). Graduates can apply online on psc.ap.gov.in. The Preliminary (Screening) Test is scheduled for 21 February 2027.",
+    "hi": "आंध्र प्रदेश लोक सेवा आयोग (APPSC) ने ग्रुप-II के 720 पदों (471 कार्यकारी और 249 गैर-कार्यकारी) की अधिसूचना जारी की है। स्नातक उम्मीदवार psc.ap.gov.in पर ऑनलाइन आवेदन कर सकते हैं। प्रारंभिक (स्क्रीनिंग) परीक्षा 21 फरवरी 2027 को प्रस्तावित है।",
+    "regional": {
+      "lang": "te",
+      "text": "ఆంధ్రప్రదేశ్ పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) 720 గ్రూప్-II పోస్టులకు (471 ఎగ్జిక్యూటివ్, 249 నాన్-ఎగ్జిక్యూటివ్) నోటిఫికేషన్ విడుదల చేసింది. డిగ్రీ ఉత్తీర్ణులైన అభ్యర్థులు psc.ap.gov.in వెబ్‌సైట్‌లో ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోవచ్చు. ప్రిలిమినరీ (స్క్రీనింగ్) పరీక్ష 21 ఫిబ్రవరి 2027న జరగనుంది. దరఖాస్తు చేసే ముందు అధికారిక నోటిఫికేషన్‌ను తప్పనిసరిగా చదవండి."
+    }
+  },
+  "links": {
+    "apply": "https://psc.ap.gov.in",
+    "official": "https://psc.ap.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Sources disagree on the last date: most report 11 December 2026, one reports 30 November 2026. Earlier reports cited 686 provisional vacancies. Confirm on psc.ap.gov.in before applying.",
+    "hi": "अंतिम तिथि पर स्रोतों में मतभेद है: अधिकांश 11 दिसंबर 2026 बताते हैं, एक 30 नवंबर 2026। पहले 686 अस्थायी पद बताए गए थे। आवेदन से पहले psc.ap.gov.in पर पुष्टि करें।"
+  }
+}

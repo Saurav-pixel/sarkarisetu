@@ -1,0 +1,56 @@
+/* Simple, Medium-like reading layout. No web fonts: fast on slow mobile networks. */
+:root{--text:#242424;--muted:#6b6b6b;--line:#e6e6e6;--accent:#1a8917;--bg:#fff;--soft:#f7f7f5;--red:#c94a4a;--amber:#b7791f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 Georgia,Cambria,"Times New Roman","Noto Serif","Noto Serif Devanagari","Noto Sans Telugu","Noto Sans Bengali",serif}
+h1,h2,h3,.logo,nav,.meta,.badge,.chip,.tag,table,.byline,.crumbs,footer,input,summary{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration-color:#bbb;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.96);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.5px;text-decoration:none;color:#111}
+nav{display:flex;gap:16px;font-size:15px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted)}
+nav a.lang{color:var(--accent)}
+main{padding:28px 20px 60px}
+h1{font-size:34px;line-height:1.2;letter-spacing:-.6px;margin:.3em 0 .4em}
+h2{font-size:23px;margin:1.8em 0 .5em;letter-spacing:-.3px}
+h3{font-size:19px;margin:1.2em 0 .3em}
+.lead{font-size:20px;color:#444}
+.muted{color:var(--muted)}.small{font-size:14px}
+.byline,.crumbs{font-size:14px;color:var(--muted)}
+.crumbs a{text-decoration:none}
+.card{padding:18px 0;border-bottom:1px solid var(--line)}
+.card h3{margin:0 0 4px;font-size:20px;line-height:1.35}
+.card h3 a{text-decoration:none}
+.meta{font-size:14px;color:var(--muted);margin:0 0 6px}
+.tags{margin:6px 0;line-height:2}
+.badge,.tag,.chip{display:inline-block;font-size:13px;border-radius:99px;padding:2px 10px;text-decoration:none;white-space:nowrap}
+.badge.open{background:#e8f5e9;color:#1b5e20}
+.badge.soon{background:#fff3e0;color:#9a4b00}
+.badge.closed{background:#f1f1f1;color:#777}
+.badge.upcoming{background:#e3f2fd;color:#0d47a1}
+.tag{background:var(--soft);color:#444}
+.chips{line-height:2.4}
+.chip{border:1px solid var(--line);font-size:14px;padding:4px 12px}
+.chip span{color:var(--muted);margin-left:4px}
+.tbl{overflow-x:auto;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--soft);font-weight:600}
+.glance th{width:38%;color:var(--muted);font-weight:500}
+details.adv{border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:0 14px}
+details.adv summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:15px}
+details.adv p{margin:0 0 14px}
+.note{background:#fffbea;border-left:3px solid #e0b100;padding:12px 16px;margin:28px 0;font-size:16px}
+.hero{padding:10px 0 4px}
+.search input,.filter{width:100%;font-size:17px;padding:12px 16px;border:1px solid #ccc;border-radius:99px;outline:none;margin:6px 0 10px}
+.search input:focus,.filter:focus{border-color:var(--accent)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+ul.plain{padding-left:18px}
+ul.plain li{margin:6px 0}
+.ad-slot{margin:26px 0;min-height:0}
+.foot{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:15px}
+.foot .links a{text-decoration:none}
+@media (max-width:640px){.top{position:static}body{font-size:17px}h1{font-size:27px}.cols{grid-template-columns:1fr;gap:0}nav{gap:12px;font-size:14px}.lead{font-size:18px}}

@@ -1,0 +1,59 @@
+{
+  "slug": "wbpsc-veterinary-officer-recruitment-2026",
+  "org": "West Bengal Public Service Commission (WBPSC)",
+  "orgShort": "WBPSC",
+  "title": {
+    "en": "WBPSC Veterinary Officer Recruitment 2026 – 237 Posts (Advt. 07/2026)",
+    "hi": "WBPSC पशु चिकित्सा अधिकारी भर्ती 2026 – 237 पद (विज्ञापन 07/2026)"
+  },
+  "postName": "Veterinary Officer / Block Livestock Development Officer / Assistant Director (ARD Department)",
+  "advtNo": "07/2026",
+  "state": "west-bengal",
+  "qualifications": ["bvsc"],
+  "branches": ["veterinary"],
+  "postedOn": "2026-12-10",
+  "updatedOn": "2026-12-10",
+  "startDate": "2026-12-09",
+  "lastDate": "2026-12-29",
+  "dates": [
+    { "en": "Online application starts", "hi": "ऑनलाइन आवेदन शुरू", "date": "2026-12-09" },
+    { "en": "Last date to apply online", "hi": "ऑनलाइन आवेदन की अंतिम तिथि", "date": "2026-12-29", "time": "3:00 PM" },
+    { "en": "Application edit window", "hi": "आवेदन संशोधन विंडो", "text": "2 – 8 January 2027" }
+  ],
+  "vacancies": {
+    "total": 237,
+    "byCategory": { "general": 138, "sc": 46, "st": 13, "obc": 16, "ews": 24 }
+  },
+  "age": {
+    "relaxation": [],
+    "note": { "en": "Age limit was not available in the sources we checked. See the official notification on psc.wb.gov.in.", "hi": "आयु सीमा के लिए psc.wb.gov.in पर आधिकारिक अधिसूचना देखें।" }
+  },
+  "fee": [ { "cat": "all", "amount": "Nil (No fee)" } ],
+  "feeNote": { "en": "Fee waived for all candidates under WB Govt. Notification No. 4310/FA/O/2S-1/96/26 (NB) dated 26 Nov 2026 (as reported).", "hi": "पश्चिम बंगाल सरकार की अधिसूचना के अनुसार सभी उम्मीदवारों के लिए शुल्क माफ़।" },
+  "salary": ["₹56,100 – ₹1,44,300 (Level-16, WB ROPA)"],
+  "eligibility": {
+    "en": ["B.V.Sc. / B.V.Sc. & A.H. degree from a recognised university.", "Registration with the Veterinary Council (as per notification).", "Ability to read, write and speak Bengali (or Nepali for hill areas), as per WBPSC rules."],
+    "hi": ["मान्यता प्राप्त विश्वविद्यालय से B.V.Sc. / B.V.Sc. & A.H. डिग्री।", "पशु चिकित्सा परिषद में पंजीकरण (अधिसूचना अनुसार)।", "बांग्ला (या पहाड़ी क्षेत्रों के लिए नेपाली) पढ़ने, लिखने, बोलने की क्षमता, WBPSC नियमानुसार।"]
+  },
+  "selection": { "en": ["Written examination / Interview as per notification"], "hi": ["अधिसूचना अनुसार लिखित परीक्षा / साक्षात्कार"] },
+  "syllabus": [],
+  "syllabusNote": { "en": "See the official notification and syllabus on psc.wb.gov.in.", "hi": "psc.wb.gov.in पर आधिकारिक अधिसूचना और पाठ्यक्रम देखें।" },
+  "ad": {
+    "en": "West Bengal Public Service Commission has invited online applications for 237 Veterinary Officer posts in the Animal Resources Development Department (Advt. No. 07/2026). B.V.Sc. graduates can apply on psc.wb.gov.in from 9 to 29 December 2026. No application fee.",
+    "hi": "पश्चिम बंगाल लोक सेवा आयोग ने पशु संसाधन विकास विभाग में पशु चिकित्सा अधिकारी के 237 पदों (विज्ञापन संख्या 07/2026) के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। B.V.Sc. स्नातक 9 से 29 दिसंबर 2026 तक psc.wb.gov.in पर आवेदन कर सकते हैं। कोई आवेदन शुल्क नहीं।",
+    "regional": {
+      "lang": "bn",
+      "text": "পশ্চিমবঙ্গ পাবলিক সার্ভিস কমিশন প্রাণিসম্পদ বিকাশ দপ্তরে ২৩৭টি ভেটেরিনারি অফিসার পদে (বিজ্ঞাপন নং ০৭/২০২৬) অনলাইন আবেদন আহ্বান করেছে। বি.ভি.এসসি. ডিগ্রিধারী প্রার্থীরা ৯ থেকে ২৯ ডিসেম্বর ২০২৬ পর্যন্ত psc.wb.gov.in ওয়েবসাইটে আবেদন করতে পারবেন। কোনো আবেদন ফি লাগবে না। আবেদনের আগে অফিসিয়াল বিজ্ঞপ্তি অবশ্যই পড়ে নিন।"
+    }
+  },
+  "links": {
+    "apply": "https://psc.wb.gov.in",
+    "official": "https://psc.wb.gov.in",
+    "notification": "",
+    "syllabus": ""
+  },
+  "verifyNote": {
+    "en": "Age limit and selection stages were not available in the sources we checked. Read the official notification.",
+    "hi": "आयु सीमा और चयन प्रक्रिया आधिकारिक अधिसूचना में देखें।"
+  }
+}
