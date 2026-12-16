@@ -24,8 +24,8 @@
     "https://www.isro.gov.in": "2026-12-16",
     "https://www.aiimsexams.ac.in": "2026-12-16",
     "https://opportunities.rbi.org.in": "2026-12-16",
-    "https://licindia.in": "2026-12-14",
-    "https://sbi.co.in/web/careers": "2026-12-14"
+    "https://licindia.in": "2026-12-16",
+    "https://sbi.co.in/web/careers": "2026-12-16"
   },
   "known": [
     "https://www.nielit.gov.in",
@@ -251,6 +251,8 @@
     "https://admitcard.ukssscrecruitment.in/Home/AdmitCard/index/78",
     "https://crpf.mha.gov.in/Upload/Document/Draft_RRs_Notification_SI_GD_2026-709.pdf",
     "https://crpf.mha.gov.in/Upload/Document/Draft_Recruitment_Rules_AC_2026-357.pdf",
-    "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice"
+    "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice",
+    "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
+    "https://crpf.mha.gov.in/Upload/Document/Regarding_seeking_comments_of_stakeholder_for_amendment_revision_of_Recruitment_Rules_of_Assistant_Commandant_General_Duty_of_Group_A-270.pdf"
   ]
 }
