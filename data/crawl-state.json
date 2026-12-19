@@ -10,7 +10,7 @@
     "https://www.tnpsc.gov.in": "2026-12-18",
     "https://www.keralapsc.gov.in": "2026-12-19",
     "https://mpsc.gov.in": "2026-12-19",
-    "https://www.ossc.gov.in": "2026-12-18",
+    "https://www.ossc.gov.in": "2026-12-19",
     "https://www.ibps.in": "2026-12-19",
     "https://dsssb.delhi.gov.in": "2026-12-19",
     "https://www.jpsc.gov.in": "2026-12-19",
@@ -25,7 +25,8 @@
     "https://www.aiimsexams.ac.in": "2026-12-19",
     "https://opportunities.rbi.org.in": "2026-12-19",
     "https://licindia.in": "2026-12-19",
-    "https://sbi.co.in/web/careers": "2026-12-17"
+    "https://sbi.co.in/web/careers": "2026-12-17",
+    "https://www.osssc.gov.in": "2026-12-19"
   },
   "known": [
     "https://www.nielit.gov.in",
@@ -261,6 +262,9 @@
     "https://ibpsreg.ibps.in/crnssbloct26/",
     "https://ibpsreg.ibps.in/nseclnove26/",
     "https://ibpsreg.ibps.in/manitboct26/",
-    "https://crpf.mha.gov.in/Upload/Document/Draft_Recruitment_Rules_SI_GD_for_seeking_comments_of_stakeholder_for%20amendment_revision_of_RRs-170.pdf"
+    "https://crpf.mha.gov.in/Upload/Document/Draft_Recruitment_Rules_SI_GD_for_seeking_comments_of_stakeholder_for%20amendment_revision_of_RRs-170.pdf",
+    "https://www.osssc.gov.in/Public/Pages/Post_detail_information.aspx",
+    "https://www.osssc.gov.in/Public/Pages/Recruitment_calender.aspx",
+    "https://www.osssc.gov.in/Public/Pages/Notification.aspx"
   ]
 }
