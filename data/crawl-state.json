@@ -11,7 +11,7 @@
     "https://www.keralapsc.gov.in": "2026-12-23",
     "https://mpsc.gov.in": "2026-12-23",
     "https://www.ossc.gov.in": "2026-12-21",
-    "https://www.ibps.in": "2026-12-21",
+    "https://www.ibps.in": "2026-12-23",
     "https://dsssb.delhi.gov.in": "2026-12-23",
     "https://www.jpsc.gov.in": "2026-12-23",
     "https://hprca.hp.gov.in": "2026-12-11",
@@ -272,6 +272,7 @@
     "https://opsc.gov.in/recruitment_calendar/",
     "https://opsc.gov.in/results",
     "https://opsc.gov.in/recruitment_calendar",
-    "https://opsc.gov.in/notifications"
+    "https://opsc.gov.in/notifications",
+    "https://www.ibps.in/index.php/careers/"
   ]
 }
